@@ -3,17 +3,17 @@ kind: reference
 library: scanigma
 source: https://scanigma.com/knowledge-base/tls/ciphersuite/
 versions:
-- label: '2026-11-29'
+- label: '2026-12-06'
   ref: https://scanigma.com/knowledge-base/tls/ciphersuite/
   commit: null
   files:
     detail/old-tls-dhe-rsa-with-chacha20-poly1305-sha256.html: sha256:399a96c563682d7b0a23a12865ed063090800b2eadea8eee1335adf72536794c
-    detail/old-tls-ecdh-ecdsa-with-3des-ede-cbc-sha.html: sha256:9f786ab49819d5f7cae7eff7c9ee8e4338aca96bcaed34811a6b68443c682bd8
-    detail/old-tls-ecdh-ecdsa-with-aes-128-cbc-sha.html: sha256:7e478767c223f99cd3b8a987e0e0354090141a89dd7eab897c35519a29b421c3
-    detail/old-tls-ecdh-ecdsa-with-aes-256-cbc-sha.html: sha256:cf61615cc63039c6e35d0ed0ebb9c57d02d777070a608a7b8f89c7379aa27b51
-    detail/old-tls-ecdh-ecdsa-with-null-sha.html: sha256:5fd5f7314f5993c0c410b08be2777cbb9d810948b6217a6b7832caa663342f9e
-    detail/old-tls-ecdh-ecdsa-with-rc4-128-sha.html: sha256:3b5c5e609e0079370ac165988b207e6f1d585b0fe080f7b01c2c7b55f31ef1ea
-    detail/old-tls-ecdhe-ecdsa-with-chacha20-poly1305-sha256.html: sha256:64550fdc479d7a46fda7dd375e8b28425cbb8a527b723b738eb411f862c3aad3
+    detail/old-tls-ecdh-ecdsa-with-3des-ede-cbc-sha.html: sha256:daf19a46f24656fd28c8b4f0fee1fb838d7c9ee66f3ee07ce85caa3589e60892
+    detail/old-tls-ecdh-ecdsa-with-aes-128-cbc-sha.html: sha256:a288f8a1de8a0825ae552d57c68804159a881e590db21c302dcd6a452ba381a2
+    detail/old-tls-ecdh-ecdsa-with-aes-256-cbc-sha.html: sha256:4ab6f100d1cad6e64bdce10d5573ca081d8a0a9a7a51f09329437de4423e1fe3
+    detail/old-tls-ecdh-ecdsa-with-null-sha.html: sha256:8cd4d6b95318e6215441c8ebd92e2559a1eebbd86016f19dd5a33358eca2f72b
+    detail/old-tls-ecdh-ecdsa-with-rc4-128-sha.html: sha256:69f9661b092811aa0022b0b015cd7d5d56748ff4738d956b26a70d58e8dd692a
+    detail/old-tls-ecdhe-ecdsa-with-chacha20-poly1305-sha256.html: sha256:997ad5c38aae28342bb678a86facdaf68a88cf108e92a134adfc84325f00fc6e
     detail/old-tls-ecdhe-rsa-with-chacha20-poly1305-sha256.html: sha256:e4fe985262afadda0ec0f1796f60bdd064fc3feb9bd7253cd7935631863bccd6
     detail/old-tls-gostr341112-256-with-28147-cnt-imit.html: sha256:8d5ca2425e3c99ada1c7198f98f49a4ac87fa35b9e2816a6f7ee9261743e5fa7
     detail/old-tls-rsa-fips-with-3des-ede-cbc-sha.html: sha256:87a141980915aef089682f33fdba53acfb0f059c60a74630f62bcaf2de56224e
@@ -34,8 +34,8 @@ versions:
     detail/tls-aes-128-ccm-sha256.html: sha256:021ac4e6efd0c3fd834a449c39b3e0bca226ffaa80deedd0e6e16bc8354753bd
     detail/tls-aes-128-gcm-sha256.html: sha256:117707b12de308a2b96b30412e03dfc3e18dcfa62c3f2a89fa719525be43d936
     detail/tls-aes-256-gcm-sha384.html: sha256:dfb6be038aa20a9a1484d177a847c527734d2b35903a34beb2ca30318353e6ff
-    detail/tls-cecpq1-ecdsa-with-aes-256-gcm-sha384.html: sha256:08ca6f9df6e0ceea737820a5963c3f79c9e9f1fb9957cb54ea8ac20c1022742e
-    detail/tls-cecpq1-ecdsa-with-chacha20-poly1305-sha256.html: sha256:9a7c647dffba9c1508e21baf47e7fffdd89b6412bf297ad1d9eac6b88afe54f5
+    detail/tls-cecpq1-ecdsa-with-aes-256-gcm-sha384.html: sha256:5754af855ec723a3bdf228681839effcbab7e44c358bd3ffbec33efddf2d73eb
+    detail/tls-cecpq1-ecdsa-with-chacha20-poly1305-sha256.html: sha256:b18011c69dd578f660e3522ddd7141cbbaf172942775e85a92043898368d7c50
     detail/tls-cecpq1-rsa-with-aes-256-gcm-sha384.html: sha256:baddb1c412f2ad02c4def91b175482713c0bbfa6ffa009ea65fa0e7cc00ba089
     detail/tls-cecpq1-rsa-with-chacha20-poly1305-sha256.html: sha256:55f602adcd16f9bf93c30fb2d94ba427b9dceb03a7b7dc95d25b32e1f7eda162
     detail/tls-chacha20-poly1305-sha256.html: sha256:cc0f7b33af99692e1763c9e52e26979d2d5df8e4912b19ec81ee0c837298d46d
@@ -61,26 +61,26 @@ versions:
     detail/tls-dh-anon-with-des-cbc-sha.html: sha256:a4dce59ec440dd4e74564218051fd95a2e45252e91a90b3de96bb7c9329e2714
     detail/tls-dh-anon-with-rc4-128-md5.html: sha256:6e26d5bd638d2ed573ffb1140d6eb121c1e63c510b25e894279c42f4153c950a
     detail/tls-dh-anon-with-seed-cbc-sha.html: sha256:a6e4b653eb47bcdf186ec34fafddf534ef02347401420f51597ec944a0e6af80
-    detail/tls-dh-dss-export-with-des40-cbc-sha.html: sha256:dc5003d7a478828fe198cba483d920f6cdee1300589567c383723df3303f4491
-    detail/tls-dh-dss-with-3des-ede-cbc-sha.html: sha256:1cf6f32433e2aa828a68ae1d97c69bffa89ca531c77ed90883fc195cd619dd76
-    detail/tls-dh-dss-with-aes-128-cbc-sha.html: sha256:62cec489a90403a6946478ec0d0d3160da21a5dc8921fc311687608b5a56d9ab
-    detail/tls-dh-dss-with-aes-128-cbc-sha256.html: sha256:5f77afd021a759ebcfed5e75c243d2302e508bfe91b45fc831021257fb5b73e3
-    detail/tls-dh-dss-with-aes-128-gcm-sha256.html: sha256:ba7229f067da414817b742a39f9e7a0813a4099fc0dae260d41aaaf6d62725f0
-    detail/tls-dh-dss-with-aes-256-cbc-sha.html: sha256:32b1bbf8f4c1379f8a484fdb2e977958bc926ee701f52e606a52325ca7a01a6b
-    detail/tls-dh-dss-with-aes-256-cbc-sha256.html: sha256:19cd218eec2c90c6db98b7d61c2023779cf547c14a5a77989728b7e3905408ac
-    detail/tls-dh-dss-with-aes-256-gcm-sha384.html: sha256:075b50e79bfe2c224194d9cb007cbecfc159ca3bb8ec71743da86718b9cb05db
-    detail/tls-dh-dss-with-aria-128-cbc-sha256.html: sha256:0e77d9ab04c0b3687821a02c24c1c2fc25763ee7c26a972c4718e262f91a271c
-    detail/tls-dh-dss-with-aria-128-gcm-sha256.html: sha256:ef244a722799e552401d68276a4ec919832537972b8a15738e06663e1ffebdf9
-    detail/tls-dh-dss-with-aria-256-cbc-sha384.html: sha256:b320261cf1d7c6e99524e38fd3668032d7ae750c4910b52653fdec895353cfa2
-    detail/tls-dh-dss-with-aria-256-gcm-sha384.html: sha256:b95c3f451578ab4141c66d7f9fc41879cab811f4e74d04d0e3213fd58f4f9aca
-    detail/tls-dh-dss-with-camellia-128-cbc-sha.html: sha256:f23e39bf161d1d6df82e75e54e80cc01d4817bfbc6195f72da3e98ef6312e88a
-    detail/tls-dh-dss-with-camellia-128-cbc-sha256.html: sha256:90b508a5d3598c78adbc127089a07ec21905b87e833feb5155e0ae60550451e2
-    detail/tls-dh-dss-with-camellia-128-gcm-sha256.html: sha256:1cf9721eb5dcd56b4b42106be6d783220f6d8892e3e87cedbb84e92bf3afc21c
-    detail/tls-dh-dss-with-camellia-256-cbc-sha.html: sha256:2adc31ccd470d0353f19dfdd303ffd60d2d48ae0245e0530ea6cd3bad86c8b80
-    detail/tls-dh-dss-with-camellia-256-cbc-sha256.html: sha256:c4637cc30b4a76419085f38c0ccba75690ed8cc24083283bbe9bed09a4d32124
-    detail/tls-dh-dss-with-camellia-256-gcm-sha384.html: sha256:4714e05c482f2ec59e87cad21094cd9ffe93162ab5852fbf2b5971c3eb094392
-    detail/tls-dh-dss-with-des-cbc-sha.html: sha256:55beebc22bfe9620db37d2ae2de414737b9bf729cabf7a81d78306a5e400ded8
-    detail/tls-dh-dss-with-seed-cbc-sha.html: sha256:25b1d68f65b962b559247274e890859c28f837dba52c8784efd4d10b475a0dab
+    detail/tls-dh-dss-export-with-des40-cbc-sha.html: sha256:b0a1169e01ff454b7e61b5f620a9def2a68a17f2c7d5f7d3e8f5b8786464691a
+    detail/tls-dh-dss-with-3des-ede-cbc-sha.html: sha256:9c397329ab9d6cfa7093f66f90b24a792c88e06503b49d00f360ccc697679ea5
+    detail/tls-dh-dss-with-aes-128-cbc-sha.html: sha256:4fcc863b36f27ab84cc41738d577df599f450899c9966fcf47c3d17c5c154f0a
+    detail/tls-dh-dss-with-aes-128-cbc-sha256.html: sha256:978ade18b7d2df8cb5a358352193ae57045d16848de0527949f394c0045477e4
+    detail/tls-dh-dss-with-aes-128-gcm-sha256.html: sha256:0155f6a808b991b4aed06823b2e7c435b5cfa7f6b8d06c7eafb9d69c0ef0740f
+    detail/tls-dh-dss-with-aes-256-cbc-sha.html: sha256:35e705a9d739ac2803f5e94a06c05bd22898a5959ec47c2c7b12f1c563a6af18
+    detail/tls-dh-dss-with-aes-256-cbc-sha256.html: sha256:fb216c425399f2212a068469082761544c4d436402a5758c5c9ee5bb12fae576
+    detail/tls-dh-dss-with-aes-256-gcm-sha384.html: sha256:448b05830a7f1d5f2b38e239cbad5f64a73bb647500725b792fe9b6dd1039269
+    detail/tls-dh-dss-with-aria-128-cbc-sha256.html: sha256:5a5c4cbdf73784fe1d49030796b7162746fe83bf955586f2bb638b5c65090b4d
+    detail/tls-dh-dss-with-aria-128-gcm-sha256.html: sha256:f03ae2e475a755a2bb6eefdeca3a56b1dedf34f840e8ec08f77c6ca3683ee9e9
+    detail/tls-dh-dss-with-aria-256-cbc-sha384.html: sha256:af7c63f5c75ca6d5812fc5a519fde98010fdaab1d7fb89df2d5519b8e3ec383e
+    detail/tls-dh-dss-with-aria-256-gcm-sha384.html: sha256:d86e1929a095e99d8426ed513ae539309b6baddeb02d51ee609f58977a047adb
+    detail/tls-dh-dss-with-camellia-128-cbc-sha.html: sha256:1b2544a08c18ead268a74604d583b4d10fc0558e5310a6e364d8ca0325b99353
+    detail/tls-dh-dss-with-camellia-128-cbc-sha256.html: sha256:247e05dfa80a30ffe41a5273efbbee53e242c8fdc9f6e9429e285464883e8130
+    detail/tls-dh-dss-with-camellia-128-gcm-sha256.html: sha256:54a6fd36efaf8403df7c1254c424dcc92f6c33bc849cc3e0c7d2c5f53be7c6c0
+    detail/tls-dh-dss-with-camellia-256-cbc-sha.html: sha256:eb39e46ebfec8eda7149a06505aeacbab56d5edef4984cfe5aec87397a7120e1
+    detail/tls-dh-dss-with-camellia-256-cbc-sha256.html: sha256:dbc12f8c60f055fcaeb21e4d858091c0e1457df1dc8713d7bf8777d178a692ad
+    detail/tls-dh-dss-with-camellia-256-gcm-sha384.html: sha256:597b83fde618302d96a759419b056aabf85f5d004ffc1fb750b5735006396708
+    detail/tls-dh-dss-with-des-cbc-sha.html: sha256:572c7696bcba03482c1cb164e07909a48129b96451f234c7135f4d58af1fe521
+    detail/tls-dh-dss-with-seed-cbc-sha.html: sha256:a1df273e52497679de3086c825907259ea35e0967d35a8e725b08a1e0f2f5cca
     detail/tls-dh-rsa-export-with-des40-cbc-sha.html: sha256:aa4e98c7c93e7b8e56c9efef6124df2e1bec5ec6264369a7e2b41ebaae737d8b
     detail/tls-dh-rsa-with-3des-ede-cbc-sha.html: sha256:c71cb6cedbcacb2455e8f71477e18bafa30d9838a1a306a85c9d6e7237b5c131
     detail/tls-dh-rsa-with-aes-128-cbc-sha.html: sha256:4548b20f11c043c058cf1a29a97ccf38ca959ea1b44ac7fa0faef8eef50722b2
@@ -101,29 +101,29 @@ versions:
     detail/tls-dh-rsa-with-camellia-256-gcm-sha384.html: sha256:c264af223556d19b6febb960291e819d3806de58bc0bb7fbcc702e1b61bf83bb
     detail/tls-dh-rsa-with-des-cbc-sha.html: sha256:15924df78d47b675eb773c35a51653c6d27537da5dd9fabaa23aad3199597582
     detail/tls-dh-rsa-with-seed-cbc-sha.html: sha256:8931356295ddc74ba057483051e28a21eb06a8ca6d66187636ab47345b70007b
-    detail/tls-dhe-dss-export-with-des40-cbc-sha.html: sha256:8c962e4e62a4fc46923266060ea4267b526c1414bfc55a483e8dfcbca6cf2b97
-    detail/tls-dhe-dss-export1024-with-des-cbc-sha.html: sha256:d58eaea8bb4d881a9e9691e9e6b1758dd482313153779b650e0c760749f4fdc5
-    detail/tls-dhe-dss-export1024-with-rc4-56-sha.html: sha256:e51f75e04679d4f9e134cf26ad491d0454fa3550a78757aa76b86c9025cadebf
-    detail/tls-dhe-dss-with-3des-ede-cbc-sha.html: sha256:a40148fb250720b7f843a1831052b85ca0ec5ab1ba2c4dcac4d8f23f391b6ea9
-    detail/tls-dhe-dss-with-aes-128-cbc-sha.html: sha256:b97fd77126388630e260eb62fd6906f0e990449b20d0b5977c2b3bc73637d72b
-    detail/tls-dhe-dss-with-aes-128-cbc-sha256.html: sha256:fbc310f33ae7de9b5f8aff2448a6d3bb801e7d75b48827b600113dcf49682b1c
-    detail/tls-dhe-dss-with-aes-128-gcm-sha256.html: sha256:4aaa606430a32dfddc0b32e58b993d081575a804541b1a54a49e2dee9d741efd
-    detail/tls-dhe-dss-with-aes-256-cbc-sha.html: sha256:22045b628bb24107cfd623c0fa16f01aff00bf6ee1636c7abce071ba1e2ab5fb
-    detail/tls-dhe-dss-with-aes-256-cbc-sha256.html: sha256:80f1ee7b43221cdbcac3b02d9eee3f65bc6fedc46f3f60a8d55fe27da41a8cb8
-    detail/tls-dhe-dss-with-aes-256-gcm-sha384.html: sha256:889170467427ac1dc9301db019ef7f69b909949980e9c10ffce2b44ee24abe76
-    detail/tls-dhe-dss-with-aria-128-cbc-sha256.html: sha256:bff6dd72e0857bb9c2e47945f3bc1c5a8641140bda0b668d5c53780a35ee1322
-    detail/tls-dhe-dss-with-aria-128-gcm-sha256.html: sha256:0a809e942c3842f2361439fab6625c3fb635dff51f959a108092d6458c8ceea7
-    detail/tls-dhe-dss-with-aria-256-cbc-sha384.html: sha256:beb174e5a513e639d9d2ff74c46cfb0ad86dd5bbc8c56faac440234ed1f52393
-    detail/tls-dhe-dss-with-aria-256-gcm-sha384.html: sha256:ef384b720f47d43a587182d1f3fc04c9d2a9c48dfd39810131e4c1071f0d9e68
-    detail/tls-dhe-dss-with-camellia-128-cbc-sha.html: sha256:3291a97e5e0f7503dce48efb688c8ae6f1e64b79a0d3062bb9738ebb037e447c
-    detail/tls-dhe-dss-with-camellia-128-cbc-sha256.html: sha256:e2a627941d6426afc8fa947f4981fec466f9491537d87e93df6c20d9046725b8
-    detail/tls-dhe-dss-with-camellia-128-gcm-sha256.html: sha256:fabe16b6cffa032d2b15aceb7d3bba7b6fdd29f5574a5ccb7c2c6b47cada7c4e
-    detail/tls-dhe-dss-with-camellia-256-cbc-sha.html: sha256:1718800fdd84bb761c4875257919fc59ab9ad2fad6d2da994bc23d4f1807243c
-    detail/tls-dhe-dss-with-camellia-256-cbc-sha256.html: sha256:147c0472b42ce1755fa0dea0a629d73311975d80b7ebea695a30a15b06c910a6
-    detail/tls-dhe-dss-with-camellia-256-gcm-sha384.html: sha256:622ac660d2c29d8c76f93de7f6a5cfe7de37bce8e2cb24c0af4e5501c6ed4c19
-    detail/tls-dhe-dss-with-des-cbc-sha.html: sha256:f7d30d096b22828f609b93c039cb1465541b61cb3059d3edc8876f9ee45a8fad
-    detail/tls-dhe-dss-with-rc4-128-sha.html: sha256:90c8bc9ee384720b6740fa570f5c6aab7370f00ef83373c8a23891847b2c4ecc
-    detail/tls-dhe-dss-with-seed-cbc-sha.html: sha256:079e5d1064a7600c01558d8da8410bcc3777f33071a6035038620c5ed28b5e25
+    detail/tls-dhe-dss-export-with-des40-cbc-sha.html: sha256:7571ab47846f4655fcbd5a2beecd550a7295220455c5f34c89824253092f607f
+    detail/tls-dhe-dss-export1024-with-des-cbc-sha.html: sha256:4189e1abeece1e78b27b71e715f68cb5bc477c788bbe8885990f15dc577a4947
+    detail/tls-dhe-dss-export1024-with-rc4-56-sha.html: sha256:933f749564afa719210255efa7e4a85ff24f2e55b21cb70a94805348d34ba5fa
+    detail/tls-dhe-dss-with-3des-ede-cbc-sha.html: sha256:2ac084e9858bbf1eebb560a2b284e91e93f0b73c4a07270f787e228a7617ad72
+    detail/tls-dhe-dss-with-aes-128-cbc-sha.html: sha256:197b6944ceb3474ca430248288214d16dc726dee6390cc8fcff849a99f5e5058
+    detail/tls-dhe-dss-with-aes-128-cbc-sha256.html: sha256:23c5156b86ddd9f19e6ab8afacade6daaf0dcc7934678c6c73073b5ea8515ec5
+    detail/tls-dhe-dss-with-aes-128-gcm-sha256.html: sha256:1c55c8ae15cdea1481ae0dc60c28cb19d7902ea9de5a4904d81906d07854f8f1
+    detail/tls-dhe-dss-with-aes-256-cbc-sha.html: sha256:742ecefd8af9ace8e469f2aa20865621f17e23f02fe6d966575d8a1b6a802d62
+    detail/tls-dhe-dss-with-aes-256-cbc-sha256.html: sha256:cd14a47488fbbaf00d7b2284e6ff0eef04529dbcd525d276aa536d164e863a53
+    detail/tls-dhe-dss-with-aes-256-gcm-sha384.html: sha256:7138fd8522213597036c71bcb516974196ca35d2fb7e7a7772238716ca241ea7
+    detail/tls-dhe-dss-with-aria-128-cbc-sha256.html: sha256:896f9e4c2d2d060760f582433d476fcab38ef3f311287d12a7d8d120ccd76d61
+    detail/tls-dhe-dss-with-aria-128-gcm-sha256.html: sha256:946044018522be31d9a84eab32cd39ade8f32b2510c7751e357191e068be19c9
+    detail/tls-dhe-dss-with-aria-256-cbc-sha384.html: sha256:f1a02d14d639cfb6c57a4907b122803cc9e9d56686291c26b88bb6da374f9482
+    detail/tls-dhe-dss-with-aria-256-gcm-sha384.html: sha256:e529c853f0649dd44267efefd1526e0494aac689fac89510ff053d57c72c77de
+    detail/tls-dhe-dss-with-camellia-128-cbc-sha.html: sha256:d7361aca17cbdcc34e0e1bd76582052dd7e64ae6fab5502ffab7a5e6d6458b32
+    detail/tls-dhe-dss-with-camellia-128-cbc-sha256.html: sha256:43b292c482592c9e585b841e6db987711378207b26646c8d5993bd3490a644b2
+    detail/tls-dhe-dss-with-camellia-128-gcm-sha256.html: sha256:c7625170f653d56b3c2433269701f07109a5c66e2b26985f40ed692dac42a49d
+    detail/tls-dhe-dss-with-camellia-256-cbc-sha.html: sha256:af04220b7d14eddc4a6c25bf4ca1612d6f85a4685740fe585b38bd130c34288d
+    detail/tls-dhe-dss-with-camellia-256-cbc-sha256.html: sha256:2d5140a31692a5372d48fdaf2c234b81040fdc25c61660006674534c6acc7128
+    detail/tls-dhe-dss-with-camellia-256-gcm-sha384.html: sha256:a3985fa6e002e3318f52fe3421d5788b0ab92d1e2c7d565569a994d833942961
+    detail/tls-dhe-dss-with-des-cbc-sha.html: sha256:e9b4a9b44d6286b4f08736b349cc28f4c43b8d102deea2a9b30ecc15e23b0acb
+    detail/tls-dhe-dss-with-rc4-128-sha.html: sha256:fa7b2ce5565a58932e41e3b7a6c57053cdfbc5b9e435e8157acad2608c2dee48
+    detail/tls-dhe-dss-with-seed-cbc-sha.html: sha256:966e545153bb72c8985fd7d7d5b9e90c03f2d05ebf6bdb2e197637239e64313b
     detail/tls-dhe-psk-with-3des-ede-cbc-sha.html: sha256:a5b73e6ade1b76a4b9d8b79e948a9e214d51aeb349725e99e63cef8f2df5a408
     detail/tls-dhe-psk-with-aes-128-cbc-sha.html: sha256:628dfa96365a9a4c174fc47d23392e64e76c8d75efe38466689cbf21fbf87f3e
     detail/tls-dhe-psk-with-aes-128-cbc-sha256.html: sha256:81a469ba9d8bd71e6391f38ec53d09879abe02fdc585730389176b8916a4bd4f
@@ -184,24 +184,24 @@ versions:
     detail/tls-ecdh-anon-with-aes-256-cbc-sha.html: sha256:f6d6c1b41444e406346a6c3d8353eb8d6d8db7a976366b9c6c768f4438c0f64c
     detail/tls-ecdh-anon-with-null-sha.html: sha256:a050ceb0990281cc62204d78e256897212298f35bd1a7d45cc52c83852823cf6
     detail/tls-ecdh-anon-with-rc4-128-sha.html: sha256:667c1e87961b613135580d668bcca02d936263a7d17a00860b99641b632917bc
-    detail/tls-ecdh-ecdsa-with-3des-ede-cbc-sha.html: sha256:affda80b4fdac96e56141c7cd458d5964ac451a62a6e020685910c5c6f5663ec
-    detail/tls-ecdh-ecdsa-with-aes-128-cbc-sha.html: sha256:8df95fa7ee940bafce62a13ebc7cd6a0ab4cb38e23e20a166a2bb5e132b4aac3
-    detail/tls-ecdh-ecdsa-with-aes-128-cbc-sha256.html: sha256:53427f27c1c8538d6995e2732a21b22662348a0cbe3281080f6c18b6b5d5e4cc
-    detail/tls-ecdh-ecdsa-with-aes-128-gcm-sha256.html: sha256:d86bdbd999bbb6ebf8f0691f72101166df6fe8e84b87040a6cbbe66d061e31f8
-    detail/tls-ecdh-ecdsa-with-aes-256-cbc-sha.html: sha256:5371a536fc41bc7c4e2c907c711976be81f7755f95db88daf5595d729adba8fd
-    detail/tls-ecdh-ecdsa-with-aes-256-cbc-sha384.html: sha256:44257222b184db30bba8de60e40536c04406c690ed55230bcb9a71eb66c82b9e
-    detail/tls-ecdh-ecdsa-with-aes-256-gcm-sha384.html: sha256:6603157fd72592397a324460918cfe002dbb0fc3d946487bb6080e16c94f177c
-    detail/tls-ecdh-ecdsa-with-aria-128-cbc-sha256.html: sha256:1c3cd7b802873744cb94babfe4a6401b9e3948897e4d0a913160008b5ad84d00
-    detail/tls-ecdh-ecdsa-with-aria-128-gcm-sha256.html: sha256:bd7d92bcc3e943ac5111ac1aa2b57540196ad0611766a606442fd660bedf1c5f
-    detail/tls-ecdh-ecdsa-with-aria-256-cbc-sha384.html: sha256:df72954989e912691001dcb65c431f1da613ea66f09a0bfdbe6bcc539ddf0743
-    detail/tls-ecdh-ecdsa-with-aria-256-gcm-sha384.html: sha256:bece8d55de7097dc3fa9f9d5d55edc61f92a64eb942a28ecee77d6b34adb6866
-    detail/tls-ecdh-ecdsa-with-camellia-128-cbc-sha256.html: sha256:a464edde6d6d9c7f487f7145e7eee889cd716ab8ce67347ba9708ab6f6f0f3f7
-    detail/tls-ecdh-ecdsa-with-camellia-128-gcm-sha256.html: sha256:6b93e7397a1bded76ab4e2416fa3d624a8d7a5bc8cab7772b62897f7411b10ad
-    detail/tls-ecdh-ecdsa-with-camellia-256-cbc-sha384.html: sha256:6a4f0c0893562390112e57f1cb219a994c039976f5216ef1047882afc49225eb
-    detail/tls-ecdh-ecdsa-with-camellia-256-gcm-sha384.html: sha256:eaaebdbde016c6f485894902807298b66177504b66e8f74391645df63b96a1f0
-    detail/tls-ecdh-ecdsa-with-des-cbc-sha.html: sha256:13f5b2157ef9ea2961e8a30fe5bacef64c2dbaafef94b39bc2e221305089423a
-    detail/tls-ecdh-ecdsa-with-null-sha.html: sha256:8f0318d8f20c59c074a2453530407a6bb4e472e7f04ad453ed8bc75bb4f245c4
-    detail/tls-ecdh-ecdsa-with-rc4-128-sha.html: sha256:8298203d4c421c0a5397c9ab4e8aedd5d04b1d69cc6409e5564b15c904f14e0a
+    detail/tls-ecdh-ecdsa-with-3des-ede-cbc-sha.html: sha256:fd01ac20afd06ea5111ec771221b4438dbbde280c719f1b1d77cbc8f1ae4e5e5
+    detail/tls-ecdh-ecdsa-with-aes-128-cbc-sha.html: sha256:00907819a425f7f749eeb282235be0291f792894de1dd0d10fb439b38de29b33
+    detail/tls-ecdh-ecdsa-with-aes-128-cbc-sha256.html: sha256:25d99a0872c64d6f3a1117989a4ee0ec51dfca569ee9c7b824aff72e73fef251
+    detail/tls-ecdh-ecdsa-with-aes-128-gcm-sha256.html: sha256:037f380a02c7a6ede238d00a43e5687e57bd5bda16fdb8d8853c3e872b17536d
+    detail/tls-ecdh-ecdsa-with-aes-256-cbc-sha.html: sha256:d3b7a3a786b1c7157479578f09cf0fb98a6ce160d5af6133e7807240f9726db8
+    detail/tls-ecdh-ecdsa-with-aes-256-cbc-sha384.html: sha256:9040e67da118bcfe1a7f01c01facde88bcb210c792d9f3e7df51c9cb64154383
+    detail/tls-ecdh-ecdsa-with-aes-256-gcm-sha384.html: sha256:5915a04579289b9eecbff6c8d73465fd48205107cb33fe3516b29fc480228c8a
+    detail/tls-ecdh-ecdsa-with-aria-128-cbc-sha256.html: sha256:a932e14850220212960c14369a8bf59d7e3c8f8f1f7ebeb02554f1d72868159b
+    detail/tls-ecdh-ecdsa-with-aria-128-gcm-sha256.html: sha256:7fc9a0ed15323b4c73e3d9a8c351498a2f5372a021f51526e9b96ed400994d47
+    detail/tls-ecdh-ecdsa-with-aria-256-cbc-sha384.html: sha256:40280df4c1de87c01e0a53ac4b19778d12f846140db6d3d173dadd22dd8c9bb9
+    detail/tls-ecdh-ecdsa-with-aria-256-gcm-sha384.html: sha256:ca0f7f88e93be2cc20d50acc97e4efaaf686cacc02002b4bb996b933c2ba6fcd
+    detail/tls-ecdh-ecdsa-with-camellia-128-cbc-sha256.html: sha256:03c29e6166e34e58f972a325f60d8c764f778467734083e54616d494a7c13b70
+    detail/tls-ecdh-ecdsa-with-camellia-128-gcm-sha256.html: sha256:3e244e61994abbd06b6db0ce3108dd582c26819bd2b6614e55c3f7c7f2e0d805
+    detail/tls-ecdh-ecdsa-with-camellia-256-cbc-sha384.html: sha256:82a7593ca0d19cc5f2272e3a2b12823a0eb6b30f4ac239232120ede9c6dadeac
+    detail/tls-ecdh-ecdsa-with-camellia-256-gcm-sha384.html: sha256:646ad569c94eeef88a34d29b56a0397c87c01aa09d6cf3e39a164a41e25533fd
+    detail/tls-ecdh-ecdsa-with-des-cbc-sha.html: sha256:bb34144ae00cfb51c18f484c73a2679f7cd82c77d030a7e5745a428ad97949bf
+    detail/tls-ecdh-ecdsa-with-null-sha.html: sha256:61bdd5c433f976fd4cbb3881b1bbeba24844e8ccb72563a6075bc4a45ce21705
+    detail/tls-ecdh-ecdsa-with-rc4-128-sha.html: sha256:84639e3ca7cfd49b0812c61c41d70e89a882e46601b503d0e34d13eb4c4f7dad
     detail/tls-ecdh-rsa-with-3des-ede-cbc-sha.html: sha256:da634d12c6062c2300b9f4cfc4e712c12b9f027a88b7b7b668dac205d635d079
     detail/tls-ecdh-rsa-with-aes-128-cbc-sha.html: sha256:06d1b6a301b1d40fc997028dc6601afe3e1ebfbf2ff6c3571e6c49f6653c2986
     detail/tls-ecdh-rsa-with-aes-128-cbc-sha256.html: sha256:4d5d2077720cae17c91f21364266b29f267d2b322d9bf81084f36eb213f5c3a7
@@ -219,30 +219,30 @@ versions:
     detail/tls-ecdh-rsa-with-camellia-256-gcm-sha384.html: sha256:3dc5acad10b4f0c73efba8498c51d627a20840f7eeedac5adb037d3a640add9d
     detail/tls-ecdh-rsa-with-null-sha.html: sha256:f26dc57de85fdabad33fe34e4d55fe7aca4c1559e687f02063b1ba318305334d
     detail/tls-ecdh-rsa-with-rc4-128-sha.html: sha256:55cecc1dbc64dcfa8dc855a3d9a0247165b366707ade5967c93af3f5a68cb38e
-    detail/tls-ecdhe-ecdsa-with-3des-ede-cbc-sha.html: sha256:3df00937499f581c960d715ed4a779661f7fb8c093c610dea5563bd5bf2ba02d
-    detail/tls-ecdhe-ecdsa-with-aes-128-cbc-sha.html: sha256:04ed98cc68bc4f470edcec95f44bc3d35737b07bb27ae377a47b75e6b7d56cc9
-    detail/tls-ecdhe-ecdsa-with-aes-128-cbc-sha256.html: sha256:745060f5441dc03084b3cc36cee114dfd7b1ac6341969aae87e74e0bc64b0632
-    detail/tls-ecdhe-ecdsa-with-aes-128-ccm-8.html: sha256:6d6c9a573358dc4d95efbdb7f1eebd9f0a6b1354eab3485c0e74cd1cf54ed170
-    detail/tls-ecdhe-ecdsa-with-aes-128-ccm.html: sha256:c8c5658a517a0facb010ad44fc5110ffd6563dc4f06435bdf370a468d0fe3047
-    detail/tls-ecdhe-ecdsa-with-aes-128-gcm-sha256.html: sha256:0d7ea14e0392d001d21ec07fb0cbcc084696e6817ebd9b9a80d3be1032ff158c
-    detail/tls-ecdhe-ecdsa-with-aes-256-cbc-sha.html: sha256:b6e0b54575f9f71641b7f6a738ec507a3d70b0494805e7b10761c177ff75a2b2
-    detail/tls-ecdhe-ecdsa-with-aes-256-cbc-sha384.html: sha256:d87f655e389063eafa3ccbd0d2e5501b0467f87c2fcfc78e5bc887f8bb25296a
-    detail/tls-ecdhe-ecdsa-with-aes-256-ccm-8.html: sha256:d8ca4e57af4ce0fd8fea8216169580d0c27dbb9128c409b10210a72afe6dda2c
-    detail/tls-ecdhe-ecdsa-with-aes-256-ccm.html: sha256:dc4cadc13257f9a6944215c6fd88eb350c585b3d74ffc77f064204605a71e155
-    detail/tls-ecdhe-ecdsa-with-aes-256-gcm-sha384.html: sha256:dde35b618e495b70bd78871395e621885ff7bc01895c684bc755c5136b10ac5a
-    detail/tls-ecdhe-ecdsa-with-aria-128-cbc-sha256.html: sha256:a327fc0212b61b9e51cf0fd217bf9fd8ae399fad0f75c78e3919fd07cac21f4d
-    detail/tls-ecdhe-ecdsa-with-aria-128-gcm-sha256.html: sha256:f7e8c9918e8c705ee3610ae5f1840855c72f3e018d94d731a57ce4c2961040bf
-    detail/tls-ecdhe-ecdsa-with-aria-256-cbc-sha384.html: sha256:162b43ebd9502990d1088cbd2a7e32353d50115bc22e73147a86fd9184a28e55
-    detail/tls-ecdhe-ecdsa-with-aria-256-gcm-sha384.html: sha256:72da49e6fc243e27ea8c2584b97d6eeec5e54c02211425105c85133227539bec
-    detail/tls-ecdhe-ecdsa-with-camellia-128-cbc-sha256.html: sha256:faa748fe15f72aacda2131133203a714946e255383f00d8e38b5f830ddfb125e
-    detail/tls-ecdhe-ecdsa-with-camellia-128-gcm-sha256.html: sha256:311e00973928d8c1ba183e597fa43b2efc495a95b76c4b1d0f6bf1a68dcb29e8
-    detail/tls-ecdhe-ecdsa-with-camellia-256-cbc-sha384.html: sha256:392a31080737f53152c4ea0e4171bdc71b337a55260584420bbd87e3d08e0436
-    detail/tls-ecdhe-ecdsa-with-camellia-256-gcm-sha384.html: sha256:3dc80655b22b34f46122aba31def9aa595a170ae3abeec20e88450ebb4e76f2c
-    detail/tls-ecdhe-ecdsa-with-chacha20-poly1305-sha256.html: sha256:e95950df8475d14569449ccb6db663942ca6de8eabce4138c0fe5384ae5b914c
-    detail/tls-ecdhe-ecdsa-with-estream-salsa20-sha1.html: sha256:c10384a30b6da2fc119f157be8f27532ed8573b3363984a96b95044898360e62
-    detail/tls-ecdhe-ecdsa-with-null-sha.html: sha256:bd0714ebad65bd40732c00660965ab0d55c84e77e5abb7a5a65b82e404979b33
-    detail/tls-ecdhe-ecdsa-with-rc4-128-sha.html: sha256:1ce5317f898ef1c3552f5f4f1bfd5838979d68cb321018ff321ddfaf055a5be1
-    detail/tls-ecdhe-ecdsa-with-salsa20-sha1.html: sha256:e0f7c30ff1fbc8d3448c67a67243cf5f905fa899146775d8d0cbecde2f364fce
+    detail/tls-ecdhe-ecdsa-with-3des-ede-cbc-sha.html: sha256:78175c5e1bff94f3de53ba8dc19f961eed94acb408482b9459b7b238e4de5138
+    detail/tls-ecdhe-ecdsa-with-aes-128-cbc-sha.html: sha256:4fcd95d04c1fc7702727e74691eed35cc59bb03357432d11503829fb55d91b65
+    detail/tls-ecdhe-ecdsa-with-aes-128-cbc-sha256.html: sha256:233595be5be8976cf9ef1c05904367b218fa1464430da404ccf4d9ef57844592
+    detail/tls-ecdhe-ecdsa-with-aes-128-ccm-8.html: sha256:81c6dbaa144fe93efed0a8bc1b2f48e36cb95e86ecd6d0ca42496dd8ceb65a97
+    detail/tls-ecdhe-ecdsa-with-aes-128-ccm.html: sha256:996d6ceb21c7dd9a952361fb9388e2cbcae2e96eab990c0987881bc097347071
+    detail/tls-ecdhe-ecdsa-with-aes-128-gcm-sha256.html: sha256:017f0d4f6a5d42ac64464e835e04ecf02af0e3fbab43db2ed317dab0578a8707
+    detail/tls-ecdhe-ecdsa-with-aes-256-cbc-sha.html: sha256:f5dae526c450900d4354894f50cb77e8df3af6447d1c7f5ed36a1512382f1fb3
+    detail/tls-ecdhe-ecdsa-with-aes-256-cbc-sha384.html: sha256:2f0fdd269743b235187d912aaeefc8e2e0ab00cd317f5aacd57aac303992de56
+    detail/tls-ecdhe-ecdsa-with-aes-256-ccm-8.html: sha256:e7e962432ea4e384be443293a231a4705dea67a00be3ce9f108a9c7b567d6cb8
+    detail/tls-ecdhe-ecdsa-with-aes-256-ccm.html: sha256:54472da678cd25b9030700f4e1e472554c75e0e3fd321a8774331f85e0cfed54
+    detail/tls-ecdhe-ecdsa-with-aes-256-gcm-sha384.html: sha256:513eb29699e2cd8a02c0084c4046189a0f8fbc405f0fc9b2afbd44a6917fb733
+    detail/tls-ecdhe-ecdsa-with-aria-128-cbc-sha256.html: sha256:ae4211206bd9b74504002b3cc5219ac390f38d2ac6254038ae5fb54335a6c777
+    detail/tls-ecdhe-ecdsa-with-aria-128-gcm-sha256.html: sha256:2a80d2012b6fc1170dc59a2bdb20251c8d324eb1678f29377fbd3350495fc93d
+    detail/tls-ecdhe-ecdsa-with-aria-256-cbc-sha384.html: sha256:fd3af22e6fa5a30cc7d3bb81f1f993e753470f6e7329424be2bd21d2927c5e75
+    detail/tls-ecdhe-ecdsa-with-aria-256-gcm-sha384.html: sha256:ee29969c1fe1dc999abf7e7b48a84ab4357a41bdfc7787795494c1266e1b0dd4
+    detail/tls-ecdhe-ecdsa-with-camellia-128-cbc-sha256.html: sha256:d6c681dacd5baf44013e074423ac225fe8463cb4ae7ce78614bf305c4ed1bb0b
+    detail/tls-ecdhe-ecdsa-with-camellia-128-gcm-sha256.html: sha256:4cfa0a6e908103decc3b9bcbb1a45ea0d2929b5349dd4851b5a38373c4e756ce
+    detail/tls-ecdhe-ecdsa-with-camellia-256-cbc-sha384.html: sha256:c53032b6411a973120d92a693aafddf9e45ba486a7a23a12021d8a17bdd9b73a
+    detail/tls-ecdhe-ecdsa-with-camellia-256-gcm-sha384.html: sha256:c8ba3c8726cbbfb544248d8deca33d2f1a1f004e8c842b486dd82fc5ccafba59
+    detail/tls-ecdhe-ecdsa-with-chacha20-poly1305-sha256.html: sha256:6cd89a9c6f6098844462ee7750af7bcb95664a2541efde4280721b4aba63c555
+    detail/tls-ecdhe-ecdsa-with-estream-salsa20-sha1.html: sha256:e31913168ef47b0464f478af27e1979ca587ba6604bde5473140ff59e2bf5fd4
+    detail/tls-ecdhe-ecdsa-with-null-sha.html: sha256:6b1d0a1e88d511d219c60bce69cfeceeb657f57470b87983afb47ce2d2882500
+    detail/tls-ecdhe-ecdsa-with-rc4-128-sha.html: sha256:82c7575ed3504824697c132107b4538541f04f680b30d2b02ee17df4ae5a7ea8
+    detail/tls-ecdhe-ecdsa-with-salsa20-sha1.html: sha256:4a6add86dc92000ebfe5ca6616232073f676a2d714cd231506bf00cc093fffef
     detail/tls-ecdhe-psk-with-3des-ede-cbc-sha.html: sha256:ff560b3d1303d927536b0c4e0419b9296a1d4f3a86eeef03fc3de3edb085b90d
     detail/tls-ecdhe-psk-with-aes-128-cbc-sha.html: sha256:083b431472c6990c85f540e17f577a1681993413e2c2543e8ee4f6a82b2ec40e
     detail/tls-ecdhe-psk-with-aes-128-cbc-sha256.html: sha256:eabd7b09b64812faad29119a32c801d1ebda9d705f3836ba83db4f8d49396b18
@@ -415,9 +415,9 @@ versions:
     detail/tls-rsa-with-seed-cbc-sha.html: sha256:bc1d5dc26b36677b94f5015ee942da6acc388a59f7c2c975b1ecbbf89560f4f2
     detail/tls-sm4-ccm-sm3.html: sha256:e449e286e51109e317c587aa4ca24be82934faf51be19c870f5c9a3523c49920
     detail/tls-sm4-gcm-sm3.html: sha256:344d48a77bcc7aa401dd84573413f7525be7d537979107cf4a01669a4bc21818
-    detail/tls-srp-sha-dss-with-3des-ede-cbc-sha.html: sha256:7a21629ec1aab3dc375eed1cda69b55aeda39013b4f40f19364246d248b11066
-    detail/tls-srp-sha-dss-with-aes-128-cbc-sha.html: sha256:12ceb8bb03d77b0ac6951e4eb33440b7e2ad26aaacab4316eb836cc980ee11bf
-    detail/tls-srp-sha-dss-with-aes-256-cbc-sha.html: sha256:f61d1232c7dd9dff790af7942dea87c1863f0d882e48305c6799cd396a65db87
+    detail/tls-srp-sha-dss-with-3des-ede-cbc-sha.html: sha256:697b081f9e268f6fb4183aa23e16af2c109af18e17c1dc3cc5c13dbb5fdcce7c
+    detail/tls-srp-sha-dss-with-aes-128-cbc-sha.html: sha256:18d7dbe29a6125a07a7e1a7c55ca2f1bddf5c7a5fb7ca58d048e851071788445
+    detail/tls-srp-sha-dss-with-aes-256-cbc-sha.html: sha256:765485403ecfd0b6407f64c4421143ef03d667a2b998b36709ed983304a71312
     detail/tls-srp-sha-rsa-with-3des-ede-cbc-sha.html: sha256:f186ce26051bc97760823f3ff6aba8e21151efc873a6ce8ac3310c99dbfd4865
     detail/tls-srp-sha-rsa-with-aes-128-cbc-sha.html: sha256:01ca66d28e40d7a46ead2653ea86de21d3cc1f792f61b3419bba6833ed765632
     detail/tls-srp-sha-rsa-with-aes-256-cbc-sha.html: sha256:d1fcf4a71d873b619bdde8467a95868957d7fc0e7ccaf9b46ddc7ff7432cfa11
@@ -425,7 +425,7 @@ versions:
     detail/tls-srp-sha-with-aes-128-cbc-sha.html: sha256:c2f0b1a27a2f62ab204109e52e719c15e41faf6dcf96f6c4d7a4e74a45ca577e
     detail/tls-srp-sha-with-aes-256-cbc-sha.html: sha256:1e81d81e9aa311dc4fb2e03be7c640c1b06071e8bbc8732ed24178f0db5d9265
     listing.html: sha256:400d67972118b34879924db1d709437a235b0e44317178a0bc28ce9b5fa7b068
-  scraped_at: '2026-11-29T05:25:37.390154+00:00'
+  scraped_at: '2026-12-06T05:38:21.534730+00:00'
   status: ok
   last_error: null
   accepted: null
@@ -436,1127 +436,1127 @@ suites:
   names:
   - name: SSL_CK_NULL_WITH_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x01'
   names:
   - name: TLS_RSA_WITH_NULL_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x02'
   names:
   - name: TLS_RSA_WITH_NULL_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x03'
   names:
   - name: TLS_RSA_EXPORT_WITH_RC4_40_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x04'
   names:
   - name: TLS_RSA_WITH_RC4_128_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x05'
   names:
   - name: TLS_RSA_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x06'
   names:
   - name: TLS_RSA_EXPORT_WITH_RC2_CBC_40_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x07'
   names:
   - name: TLS_RSA_WITH_IDEA_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x08'
   names:
   - name: TLS_RSA_EXPORT_WITH_DES40_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x09'
   names:
   - name: TLS_RSA_WITH_DES_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x0A'
   names:
   - name: TLS_RSA_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x0B'
   names:
   - name: TLS_DH_DSS_EXPORT_WITH_DES40_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x0C'
   names:
   - name: TLS_DH_DSS_WITH_DES_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x0D'
   names:
   - name: TLS_DH_DSS_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x0E'
   names:
   - name: TLS_DH_RSA_EXPORT_WITH_DES40_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x0F'
   names:
   - name: TLS_DH_RSA_WITH_DES_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x10'
   names:
   - name: TLS_DH_RSA_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x11'
   names:
   - name: TLS_DHE_DSS_EXPORT_WITH_DES40_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x12'
   names:
   - name: TLS_DHE_DSS_WITH_DES_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x13'
   names:
   - name: TLS_DHE_DSS_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x14'
   names:
   - name: TLS_DHE_RSA_EXPORT_WITH_DES40_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x15'
   names:
   - name: TLS_DHE_RSA_WITH_DES_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x16'
   names:
   - name: TLS_DHE_RSA_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x17'
   names:
   - name: TLS_DH_anon_EXPORT_WITH_RC4_40_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x18'
   names:
   - name: TLS_DH_anon_WITH_RC4_128_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x19'
   names:
   - name: TLS_DH_anon_EXPORT_WITH_DES40_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x1A'
   names:
   - name: TLS_DH_anon_WITH_DES_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x1B'
   names:
   - name: TLS_DH_anon_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x1E'
   names:
   - name: TLS_KRB5_WITH_DES_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x1F'
   names:
   - name: TLS_KRB5_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x20'
   names:
   - name: TLS_KRB5_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x21'
   names:
   - name: TLS_KRB5_WITH_IDEA_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x22'
   names:
   - name: TLS_KRB5_WITH_DES_CBC_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x23'
   names:
   - name: TLS_KRB5_WITH_3DES_EDE_CBC_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x24'
   names:
   - name: TLS_KRB5_WITH_RC4_128_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x25'
   names:
   - name: TLS_KRB5_WITH_IDEA_CBC_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x26'
   names:
   - name: TLS_KRB5_EXPORT_WITH_DES_CBC_40_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x27'
   names:
   - name: TLS_KRB5_EXPORT_WITH_RC2_CBC_40_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x28'
   names:
   - name: TLS_KRB5_EXPORT_WITH_RC4_40_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x29'
   names:
   - name: TLS_KRB5_EXPORT_WITH_DES_CBC_40_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x2A'
   names:
   - name: TLS_KRB5_EXPORT_WITH_RC2_CBC_40_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x2B'
   names:
   - name: TLS_KRB5_EXPORT_WITH_RC4_40_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x2C'
   names:
   - name: TLS_PSK_WITH_NULL_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x2D'
   names:
   - name: TLS_DHE_PSK_WITH_NULL_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x2E'
   names:
   - name: TLS_RSA_PSK_WITH_NULL_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x2F'
   names:
   - name: TLS_RSA_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x30'
   names:
   - name: TLS_DH_DSS_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x31'
   names:
   - name: TLS_DH_RSA_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x32'
   names:
   - name: TLS_DHE_DSS_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x33'
   names:
   - name: TLS_DHE_RSA_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x34'
   names:
   - name: TLS_DH_anon_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x35'
   names:
   - name: TLS_RSA_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x36'
   names:
   - name: TLS_DH_DSS_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x37'
   names:
   - name: TLS_DH_RSA_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x38'
   names:
   - name: TLS_DHE_DSS_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x39'
   names:
   - name: TLS_DHE_RSA_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x3A'
   names:
   - name: TLS_DH_anon_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x3B'
   names:
   - name: TLS_RSA_WITH_NULL_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x3C'
   names:
   - name: TLS_RSA_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x3D'
   names:
   - name: TLS_RSA_WITH_AES_256_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x3E'
   names:
   - name: TLS_DH_DSS_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x3F'
   names:
   - name: TLS_DH_RSA_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x40'
   names:
   - name: TLS_DHE_DSS_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x41'
   names:
   - name: TLS_RSA_WITH_CAMELLIA_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x42'
   names:
   - name: TLS_DH_DSS_WITH_CAMELLIA_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x43'
   names:
   - name: TLS_DH_RSA_WITH_CAMELLIA_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x44'
   names:
   - name: TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x45'
   names:
   - name: TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x46'
   names:
   - name: TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x47'
   names:
   - name: OLD_TLS_ECDH_ECDSA_WITH_NULL_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x48'
   names:
   - name: OLD_TLS_ECDH_ECDSA_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x49'
   names:
   - name: TLS_ECDH_ECDSA_WITH_DES_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x4A'
   names:
   - name: OLD_TLS_ECDH_ECDSA_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x4B'
   names:
   - name: OLD_TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x4C'
   names:
   - name: OLD_TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x60'
   names:
   - name: TLS_RSA_EXPORT1024_WITH_RC4_56_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x61'
   names:
   - name: TLS_RSA_EXPORT1024_WITH_RC2_CBC_56_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x62'
   names:
   - name: TLS_RSA_EXPORT1024_WITH_DES_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x63'
   names:
   - name: TLS_DHE_DSS_EXPORT1024_WITH_DES_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x64'
   names:
   - name: TLS_RSA_EXPORT1024_WITH_RC4_56_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x65'
   names:
   - name: TLS_DHE_DSS_EXPORT1024_WITH_RC4_56_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x66'
   names:
   - name: TLS_DHE_DSS_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x67'
   names:
   - name: TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x68'
   names:
   - name: TLS_DH_DSS_WITH_AES_256_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x69'
   names:
   - name: TLS_DH_RSA_WITH_AES_256_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x6A'
   names:
   - name: TLS_DHE_DSS_WITH_AES_256_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x6B'
   names:
   - name: TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x6C'
   names:
   - name: TLS_DH_anon_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x6D'
   names:
   - name: TLS_DH_anon_WITH_AES_256_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x80'
   names:
   - name: TLS_GOSTR341094_WITH_28147_CNT_IMIT
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x81'
   names:
   - name: TLS_GOSTR341001_WITH_28147_CNT_IMIT
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x82'
   names:
   - name: TLS_GOSTR341094_WITH_NULL_GOSTR3411
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x83'
   names:
   - name: TLS_GOSTR341001_WITH_NULL_GOSTR3411
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x84'
   names:
   - name: TLS_RSA_WITH_CAMELLIA_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x85'
   names:
   - name: TLS_DH_DSS_WITH_CAMELLIA_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x86'
   names:
   - name: TLS_DH_RSA_WITH_CAMELLIA_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x87'
   names:
   - name: TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x88'
   names:
   - name: TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x89'
   names:
   - name: TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x8A'
   names:
   - name: TLS_PSK_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x8B'
   names:
   - name: TLS_PSK_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x8C'
   names:
   - name: TLS_PSK_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x8D'
   names:
   - name: TLS_PSK_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x8E'
   names:
   - name: TLS_DHE_PSK_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x8F'
   names:
   - name: TLS_DHE_PSK_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x90'
   names:
   - name: TLS_DHE_PSK_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x91'
   names:
   - name: TLS_DHE_PSK_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x92'
   names:
   - name: TLS_RSA_PSK_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x93'
   names:
   - name: TLS_RSA_PSK_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x94'
   names:
   - name: TLS_RSA_PSK_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x95'
   names:
   - name: TLS_RSA_PSK_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x96'
   names:
   - name: TLS_RSA_WITH_SEED_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x97'
   names:
   - name: TLS_DH_DSS_WITH_SEED_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x98'
   names:
   - name: TLS_DH_RSA_WITH_SEED_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x99'
   names:
   - name: TLS_DHE_DSS_WITH_SEED_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x9A'
   names:
   - name: TLS_DHE_RSA_WITH_SEED_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x9B'
   names:
   - name: TLS_DH_anon_WITH_SEED_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x9C'
   names:
   - name: TLS_RSA_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x9D'
   names:
   - name: TLS_RSA_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x9E'
   names:
   - name: TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0x9F'
   names:
   - name: TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xA0'
   names:
   - name: TLS_DH_RSA_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xA1'
   names:
   - name: TLS_DH_RSA_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xA2'
   names:
   - name: TLS_DHE_DSS_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xA3'
   names:
   - name: TLS_DHE_DSS_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xA4'
   names:
   - name: TLS_DH_DSS_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xA5'
   names:
   - name: TLS_DH_DSS_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xA6'
   names:
   - name: TLS_DH_anon_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xA7'
   names:
   - name: TLS_DH_anon_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xA8'
   names:
   - name: TLS_PSK_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xA9'
   names:
   - name: TLS_PSK_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xAA'
   names:
   - name: TLS_DHE_PSK_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xAB'
   names:
   - name: TLS_DHE_PSK_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xAC'
   names:
   - name: TLS_RSA_PSK_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xAD'
   names:
   - name: TLS_RSA_PSK_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xAE'
   names:
   - name: TLS_PSK_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xAF'
   names:
   - name: TLS_PSK_WITH_AES_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xB0'
   names:
   - name: TLS_PSK_WITH_NULL_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xB1'
   names:
   - name: TLS_PSK_WITH_NULL_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xB2'
   names:
   - name: TLS_DHE_PSK_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xB3'
   names:
   - name: TLS_DHE_PSK_WITH_AES_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xB4'
   names:
   - name: TLS_DHE_PSK_WITH_NULL_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xB5'
   names:
   - name: TLS_DHE_PSK_WITH_NULL_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xB6'
   names:
   - name: TLS_RSA_PSK_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xB7'
   names:
   - name: TLS_RSA_PSK_WITH_AES_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xB8'
   names:
   - name: TLS_RSA_PSK_WITH_NULL_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xB9'
   names:
   - name: TLS_RSA_PSK_WITH_NULL_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xBA'
   names:
   - name: TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xBB'
   names:
   - name: TLS_DH_DSS_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xBC'
   names:
   - name: TLS_DH_RSA_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xBD'
   names:
   - name: TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xBE'
   names:
   - name: TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xBF'
   names:
   - name: TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xC0'
   names:
   - name: TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xC1'
   names:
   - name: TLS_DH_DSS_WITH_CAMELLIA_256_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xC2'
   names:
   - name: TLS_DH_RSA_WITH_CAMELLIA_256_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xC3'
   names:
   - name: TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xC4'
   names:
   - name: TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xC5'
   names:
   - name: TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xC6'
   names:
   - name: TLS_SM4_GCM_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x00'
   - '0xC7'
   names:
   - name: TLS_SM4_CCM_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x01'
   - '0x00'
@@ -1564,7 +1564,7 @@ suites:
   names:
   - name: SSL_CK_RC4_128_WITH_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x02'
   - '0x00'
@@ -1572,7 +1572,7 @@ suites:
   names:
   - name: SSL_CK_RC4_128_EXPORT40_WITH_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x03'
   - '0x00'
@@ -1580,7 +1580,7 @@ suites:
   names:
   - name: SSL_CK_RC2_128_CBC_WITH_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x04'
   - '0x00'
@@ -1588,7 +1588,7 @@ suites:
   names:
   - name: SSL_CK_RC2_128_CBC_EXPORT40_WITH_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x05'
   - '0x00'
@@ -1596,7 +1596,7 @@ suites:
   names:
   - name: SSL_CK_IDEA_128_CBC_WITH_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x06'
   - '0x00'
@@ -1604,7 +1604,7 @@ suites:
   names:
   - name: SSL_CK_DES_64_CBC_WITH_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x06'
   - '0x01'
@@ -1612,7 +1612,7 @@ suites:
   names:
   - name: SSL_CK_DES_64_CBC_WITH_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x07'
   - '0x00'
@@ -1620,7 +1620,7 @@ suites:
   names:
   - name: SSL_CK_DES_192_EDE3_CBC_WITH_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x07'
   - '0x01'
@@ -1628,7 +1628,7 @@ suites:
   names:
   - name: SSL_CK_DES_192_EDE3_CBC_WITH_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x08'
   - '0x00'
@@ -1636,1673 +1636,1673 @@ suites:
   names:
   - name: SSL_CK_RC4_64_WITH_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x13'
   - '0x01'
   names:
   - name: TLS_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x13'
   - '0x02'
   names:
   - name: TLS_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x13'
   - '0x03'
   names:
   - name: TLS_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x13'
   - '0x04'
   names:
   - name: TLS_AES_128_CCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x13'
   - '0x05'
   names:
   - name: TLS_AES_128_CCM_8_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x16'
   - '0xB7'
   names:
   - name: TLS_CECPQ1_RSA_WITH_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x16'
   - '0xB8'
   names:
   - name: TLS_CECPQ1_ECDSA_WITH_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x16'
   - '0xB9'
   names:
   - name: TLS_CECPQ1_RSA_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0x16'
   - '0xBA'
   names:
   - name: TLS_CECPQ1_ECDSA_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x01'
   names:
   - name: TLS_ECDH_ECDSA_WITH_NULL_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x02'
   names:
   - name: TLS_ECDH_ECDSA_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x03'
   names:
   - name: TLS_ECDH_ECDSA_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x04'
   names:
   - name: TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x05'
   names:
   - name: TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x06'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_NULL_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x07'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x08'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x09'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x0A'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x0B'
   names:
   - name: TLS_ECDH_RSA_WITH_NULL_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x0C'
   names:
   - name: TLS_ECDH_RSA_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x0D'
   names:
   - name: TLS_ECDH_RSA_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x0E'
   names:
   - name: TLS_ECDH_RSA_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x0F'
   names:
   - name: TLS_ECDH_RSA_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x10'
   names:
   - name: TLS_ECDHE_RSA_WITH_NULL_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x11'
   names:
   - name: TLS_ECDHE_RSA_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x12'
   names:
   - name: TLS_ECDHE_RSA_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x13'
   names:
   - name: TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x14'
   names:
   - name: TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x15'
   names:
   - name: TLS_ECDH_anon_WITH_NULL_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x16'
   names:
   - name: TLS_ECDH_anon_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x17'
   names:
   - name: TLS_ECDH_anon_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x18'
   names:
   - name: TLS_ECDH_anon_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x19'
   names:
   - name: TLS_ECDH_anon_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x1A'
   names:
   - name: TLS_SRP_SHA_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x1B'
   names:
   - name: TLS_SRP_SHA_RSA_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x1C'
   names:
   - name: TLS_SRP_SHA_DSS_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x1D'
   names:
   - name: TLS_SRP_SHA_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x1E'
   names:
   - name: TLS_SRP_SHA_RSA_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x1F'
   names:
   - name: TLS_SRP_SHA_DSS_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x20'
   names:
   - name: TLS_SRP_SHA_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x21'
   names:
   - name: TLS_SRP_SHA_RSA_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x22'
   names:
   - name: TLS_SRP_SHA_DSS_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x23'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x24'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x25'
   names:
   - name: TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x26'
   names:
   - name: TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x27'
   names:
   - name: TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x28'
   names:
   - name: TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x29'
   names:
   - name: TLS_ECDH_RSA_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x2A'
   names:
   - name: TLS_ECDH_RSA_WITH_AES_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x2B'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x2C'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x2D'
   names:
   - name: TLS_ECDH_ECDSA_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x2E'
   names:
   - name: TLS_ECDH_ECDSA_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x2F'
   names:
   - name: TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x30'
   names:
   - name: TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x31'
   names:
   - name: TLS_ECDH_RSA_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x32'
   names:
   - name: TLS_ECDH_RSA_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x33'
   names:
   - name: TLS_ECDHE_PSK_WITH_RC4_128_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x34'
   names:
   - name: TLS_ECDHE_PSK_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x35'
   names:
   - name: TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x36'
   names:
   - name: TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x37'
   names:
   - name: TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x38'
   names:
   - name: TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x39'
   names:
   - name: TLS_ECDHE_PSK_WITH_NULL_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x3A'
   names:
   - name: TLS_ECDHE_PSK_WITH_NULL_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x3B'
   names:
   - name: TLS_ECDHE_PSK_WITH_NULL_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x3C'
   names:
   - name: TLS_RSA_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x3D'
   names:
   - name: TLS_RSA_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x3E'
   names:
   - name: TLS_DH_DSS_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x3F'
   names:
   - name: TLS_DH_DSS_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x40'
   names:
   - name: TLS_DH_RSA_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x41'
   names:
   - name: TLS_DH_RSA_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x42'
   names:
   - name: TLS_DHE_DSS_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x43'
   names:
   - name: TLS_DHE_DSS_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x44'
   names:
   - name: TLS_DHE_RSA_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x45'
   names:
   - name: TLS_DHE_RSA_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x46'
   names:
   - name: TLS_DH_anon_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x47'
   names:
   - name: TLS_DH_anon_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x48'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x49'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x4A'
   names:
   - name: TLS_ECDH_ECDSA_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x4B'
   names:
   - name: TLS_ECDH_ECDSA_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x4C'
   names:
   - name: TLS_ECDHE_RSA_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x4D'
   names:
   - name: TLS_ECDHE_RSA_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x4E'
   names:
   - name: TLS_ECDH_RSA_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x4F'
   names:
   - name: TLS_ECDH_RSA_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x50'
   names:
   - name: TLS_RSA_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x51'
   names:
   - name: TLS_RSA_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x52'
   names:
   - name: TLS_DHE_RSA_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x53'
   names:
   - name: TLS_DHE_RSA_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x54'
   names:
   - name: TLS_DH_RSA_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x55'
   names:
   - name: TLS_DH_RSA_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x56'
   names:
   - name: TLS_DHE_DSS_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x57'
   names:
   - name: TLS_DHE_DSS_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x58'
   names:
   - name: TLS_DH_DSS_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x59'
   names:
   - name: TLS_DH_DSS_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x5A'
   names:
   - name: TLS_DH_anon_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x5B'
   names:
   - name: TLS_DH_anon_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x5C'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x5D'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x5E'
   names:
   - name: TLS_ECDH_ECDSA_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x5F'
   names:
   - name: TLS_ECDH_ECDSA_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x60'
   names:
   - name: TLS_ECDHE_RSA_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x61'
   names:
   - name: TLS_ECDHE_RSA_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x62'
   names:
   - name: TLS_ECDH_RSA_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x63'
   names:
   - name: TLS_ECDH_RSA_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x64'
   names:
   - name: TLS_PSK_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x65'
   names:
   - name: TLS_PSK_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x66'
   names:
   - name: TLS_DHE_PSK_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x67'
   names:
   - name: TLS_DHE_PSK_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x68'
   names:
   - name: TLS_RSA_PSK_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x69'
   names:
   - name: TLS_RSA_PSK_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x6A'
   names:
   - name: TLS_PSK_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x6B'
   names:
   - name: TLS_PSK_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x6C'
   names:
   - name: TLS_DHE_PSK_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x6D'
   names:
   - name: TLS_DHE_PSK_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x6E'
   names:
   - name: TLS_RSA_PSK_WITH_ARIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x6F'
   names:
   - name: TLS_RSA_PSK_WITH_ARIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x70'
   names:
   - name: TLS_ECDHE_PSK_WITH_ARIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x71'
   names:
   - name: TLS_ECDHE_PSK_WITH_ARIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x72'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x73'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x74'
   names:
   - name: TLS_ECDH_ECDSA_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x75'
   names:
   - name: TLS_ECDH_ECDSA_WITH_CAMELLIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x76'
   names:
   - name: TLS_ECDHE_RSA_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x77'
   names:
   - name: TLS_ECDHE_RSA_WITH_CAMELLIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x78'
   names:
   - name: TLS_ECDH_RSA_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x79'
   names:
   - name: TLS_ECDH_RSA_WITH_CAMELLIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x7A'
   names:
   - name: TLS_RSA_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x7B'
   names:
   - name: TLS_RSA_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x7C'
   names:
   - name: TLS_DHE_RSA_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x7D'
   names:
   - name: TLS_DHE_RSA_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x7E'
   names:
   - name: TLS_DH_RSA_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x7F'
   names:
   - name: TLS_DH_RSA_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x80'
   names:
   - name: TLS_DHE_DSS_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x81'
   names:
   - name: TLS_DHE_DSS_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x82'
   names:
   - name: TLS_DH_DSS_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x83'
   names:
   - name: TLS_DH_DSS_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x84'
   names:
   - name: TLS_DH_anon_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x85'
   names:
   - name: TLS_DH_anon_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x86'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x87'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x88'
   names:
   - name: TLS_ECDH_ECDSA_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x89'
   names:
   - name: TLS_ECDH_ECDSA_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x8A'
   names:
   - name: TLS_ECDHE_RSA_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x8B'
   names:
   - name: TLS_ECDHE_RSA_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x8C'
   names:
   - name: TLS_ECDH_RSA_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x8D'
   names:
   - name: TLS_ECDH_RSA_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x8E'
   names:
   - name: TLS_PSK_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x8F'
   names:
   - name: TLS_PSK_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x90'
   names:
   - name: TLS_DHE_PSK_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x91'
   names:
   - name: TLS_DHE_PSK_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x92'
   names:
   - name: TLS_RSA_PSK_WITH_CAMELLIA_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x93'
   names:
   - name: TLS_RSA_PSK_WITH_CAMELLIA_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x94'
   names:
   - name: TLS_PSK_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x95'
   names:
   - name: TLS_PSK_WITH_CAMELLIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x96'
   names:
   - name: TLS_DHE_PSK_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x97'
   names:
   - name: TLS_DHE_PSK_WITH_CAMELLIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x98'
   names:
   - name: TLS_RSA_PSK_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x99'
   names:
   - name: TLS_RSA_PSK_WITH_CAMELLIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x9A'
   names:
   - name: TLS_ECDHE_PSK_WITH_CAMELLIA_128_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x9B'
   names:
   - name: TLS_ECDHE_PSK_WITH_CAMELLIA_256_CBC_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x9C'
   names:
   - name: TLS_RSA_WITH_AES_128_CCM
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x9D'
   names:
   - name: TLS_RSA_WITH_AES_256_CCM
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x9E'
   names:
   - name: TLS_DHE_RSA_WITH_AES_128_CCM
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0x9F'
   names:
   - name: TLS_DHE_RSA_WITH_AES_256_CCM
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xA0'
   names:
   - name: TLS_RSA_WITH_AES_128_CCM_8
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xA1'
   names:
   - name: TLS_RSA_WITH_AES_256_CCM_8
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xA2'
   names:
   - name: TLS_DHE_RSA_WITH_AES_128_CCM_8
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xA3'
   names:
   - name: TLS_DHE_RSA_WITH_AES_256_CCM_8
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xA4'
   names:
   - name: TLS_PSK_WITH_AES_128_CCM
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xA5'
   names:
   - name: TLS_PSK_WITH_AES_256_CCM
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xA6'
   names:
   - name: TLS_DHE_PSK_WITH_AES_128_CCM
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xA7'
   names:
   - name: TLS_DHE_PSK_WITH_AES_256_CCM
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xA8'
   names:
   - name: TLS_PSK_WITH_AES_128_CCM_8
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xA9'
   names:
   - name: TLS_PSK_WITH_AES_256_CCM_8
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xAA'
   names:
   - name: TLS_DHE_PSK_WITH_AES_128_CCM_8
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xAB'
   names:
   - name: TLS_DHE_PSK_WITH_AES_256_CCM_8
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xAC'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_AES_128_CCM
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xAD'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_AES_256_CCM
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xAE'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_AES_128_CCM_8
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC0'
   - '0xAF'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_AES_256_CCM_8
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC1'
   - '0x00'
   names:
   - name: TLS_GOSTR341112_256_WITH_KUZNYECHIK_CTR_OMAC
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC1'
   - '0x01'
   names:
   - name: TLS_GOSTR341112_256_WITH_MAGMA_CTR_OMAC
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC1'
   - '0x02'
   names:
   - name: TLS_GOSTR341112_256_WITH_28147_CNT_IMIT
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC1'
   - '0x03'
   names:
   - name: TLS_GOSTR341112_256_WITH_KUZNYECHIK_MGM_L
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC1'
   - '0x04'
   names:
   - name: TLS_GOSTR341112_256_WITH_MAGMA_MGM_L
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC1'
   - '0x05'
   names:
   - name: TLS_GOSTR341112_256_WITH_KUZNYECHIK_MGM_S
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xC1'
   - '0x06'
   names:
   - name: TLS_GOSTR341112_256_WITH_MAGMA_MGM_S
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xCC'
   - '0x13'
   names:
   - name: OLD_TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xCC'
   - '0x14'
   names:
   - name: OLD_TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xCC'
   - '0x15'
   names:
   - name: OLD_TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xCC'
   - '0xA8'
   names:
   - name: TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xCC'
   - '0xA9'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xCC'
   - '0xAA'
   names:
   - name: TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xCC'
   - '0xAB'
   names:
   - name: TLS_PSK_WITH_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xCC'
   - '0xAC'
   names:
   - name: TLS_ECDHE_PSK_WITH_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xCC'
   - '0xAD'
   names:
   - name: TLS_DHE_PSK_WITH_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xCC'
   - '0xAE'
   names:
   - name: TLS_RSA_PSK_WITH_CHACHA20_POLY1305_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xD0'
   - '0x01'
   names:
   - name: TLS_ECDHE_PSK_WITH_AES_128_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xD0'
   - '0x02'
   names:
   - name: TLS_ECDHE_PSK_WITH_AES_256_GCM_SHA384
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xD0'
   - '0x03'
   names:
   - name: TLS_ECDHE_PSK_WITH_AES_128_CCM_8_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xD0'
   - '0x05'
   names:
   - name: TLS_ECDHE_PSK_WITH_AES_128_CCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x11'
   names:
   - name: TLS_ECDHE_SM4_CBC_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x13'
   names:
   - name: TLS_ECC_SM4_CBC_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x15'
   names:
   - name: TLS_IBSDH_SM4_CBC_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x17'
   names:
   - name: TLS_IBC_SM4_CBC_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x19'
   names:
   - name: TLS_RSA_SM4_CBC_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x1A'
   names:
   - name: TLS_RSA_SM4_CBC_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x1C'
   names:
   - name: TLS_RSA_SM4_CBC_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x51'
   names:
   - name: TLS_ECDHE_SM4_GCM_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x52'
   names:
   - name: TLS_ECDHE_SM4_CCM_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x53'
   names:
   - name: TLS_ECC_SM4_GCM_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x55'
   names:
   - name: TLS_IBSDH_SM4_GCM_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x57'
   names:
   - name: TLS_IBC_SM4_GCM_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x59'
   names:
   - name: TLS_RSA_SM4_GCM_SM3
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE0'
   - '0x5A'
   names:
   - name: TLS_RSA_SM4_GCM_SHA256
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x10'
   names:
   - name: TLS_RSA_WITH_ESTREAM_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x11'
   names:
   - name: TLS_RSA_WITH_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x12'
   names:
   - name: TLS_ECDHE_RSA_WITH_ESTREAM_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x13'
   names:
   - name: TLS_ECDHE_RSA_WITH_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x14'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_ESTREAM_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x15'
   names:
   - name: TLS_ECDHE_ECDSA_WITH_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x16'
   names:
   - name: TLS_PSK_WITH_ESTREAM_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x17'
   names:
   - name: TLS_PSK_WITH_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x18'
   names:
   - name: TLS_ECDHE_PSK_WITH_ESTREAM_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x19'
   names:
   - name: TLS_ECDHE_PSK_WITH_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x1A'
   names:
   - name: TLS_RSA_PSK_WITH_ESTREAM_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x1B'
   names:
   - name: TLS_RSA_PSK_WITH_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x1C'
   names:
   - name: TLS_DHE_PSK_WITH_ESTREAM_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x1D'
   names:
   - name: TLS_DHE_PSK_WITH_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x1E'
   names:
   - name: TLS_DHE_RSA_WITH_ESTREAM_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xE4'
   - '0x1F'
   names:
   - name: TLS_DHE_RSA_WITH_SALSA20_SHA1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xFE'
   - '0xFE'
   names:
   - name: TLS_RSA_FIPS_WITH_DES_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xFE'
   - '0xFF'
   names:
   - name: TLS_RSA_FIPS_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xFF'
   - '0x80'
   names:
   - name: TLS_RSA_WITH_RC2_CBC_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xFF'
   - '0x80'
@@ -3310,53 +3310,53 @@ suites:
   names:
   - name: SSL_CK_DES_64_CFB64_WITH_MD5_1
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xFF'
   - '0x81'
   names:
   - name: TLS_RSA_WITH_IDEA_CBC_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xFF'
   - '0x82'
   names:
   - name: TLS_RSA_WITH_DES_CBC_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xFF'
   - '0x83'
   names:
   - name: TLS_RSA_WITH_3DES_EDE_CBC_MD5
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xFF'
   - '0x85'
   names:
   - name: OLD_TLS_GOSTR341112_256_WITH_28147_CNT_IMIT
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xFF'
   - '0x87'
   names:
   - name: TLS_GOSTR341112_256_WITH_NULL_GOSTR3411
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xFF'
   - '0xE0'
   names:
   - name: OLD_TLS_RSA_FIPS_WITH_DES_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
 - code_point:
   - '0xFF'
   - '0xE1'
   names:
   - name: OLD_TLS_RSA_FIPS_WITH_3DES_EDE_CBC_SHA
     versions:
-    - '2026-11-29'
+    - '2026-12-06'
