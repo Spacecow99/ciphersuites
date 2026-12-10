@@ -494,6 +494,46 @@ suites:
   aead: false
 - code_point:
   - '0x00'
+  - '0x1C'
+  name: SSL_FORTEZZA_KEA_WITH_NULL_SHA
+  sources:
+  - overlay
+  provenance: rfc
+  references:
+  - type: rfc
+    id: RFC 6101
+    note: RFC 6101 appendix A.6 defines this suite. IANA lists 0x00,0x1C-1D as reserved to avoid conflicts with SSLv3.
+  protocol: SSL
+  key_exchange: FORTEZZA KEA
+  authentication: FORTEZZA KEA
+  encryption: 'NULL'
+  hashing: SHA
+  old: false
+  export: false
+  fips: false
+  aead: false
+- code_point:
+  - '0x00'
+  - '0x1D'
+  name: SSL_FORTEZZA_KEA_WITH_FORTEZZA_CBC_SHA
+  sources:
+  - overlay
+  provenance: rfc
+  references:
+  - type: rfc
+    id: RFC 6101
+    note: RFC 6101 appendix A.6 defines this suite. IANA lists 0x00,0x1C-1D as reserved to avoid conflicts with SSLv3.
+  protocol: SSL
+  key_exchange: FORTEZZA KEA
+  authentication: FORTEZZA KEA
+  encryption: FORTEZZA CBC
+  hashing: SHA
+  old: false
+  export: false
+  fips: false
+  aead: false
+- code_point:
+  - '0x00'
   - '0x1E'
   name: TLS_KRB5_WITH_DES_CBC_SHA
   sources:
@@ -1517,14 +1557,14 @@ suites:
   sources:
   - iana
   protocol: TLS
-  key_exchange: ASCONAEAD128
-  authentication: ASCONHASH256
-  encryption: ''
-  hashing: ''
+  key_exchange: '-'
+  authentication: '-'
+  encryption: ASCONAEAD128
+  hashing: ASCONHASH256
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0x00'
   - '0x6F'
@@ -1532,14 +1572,14 @@ suites:
   sources:
   - iana
   protocol: TLS
-  key_exchange: ASCONAEAD128
-  authentication: SHA256
-  encryption: ''
-  hashing: ''
+  key_exchange: '-'
+  authentication: '-'
+  encryption: ASCONAEAD128
+  hashing: SHA256
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0x00'
   - '0x70'
@@ -1547,14 +1587,14 @@ suites:
   sources:
   - iana
   protocol: TLS
-  key_exchange: AES
-  authentication: 128 GCM ASCONHASH256
-  encryption: ''
-  hashing: ''
+  key_exchange: '-'
+  authentication: '-'
+  encryption: AES 128 GCM
+  hashing: ASCONHASH256
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0x00'
   - '0x71'
@@ -1562,14 +1602,14 @@ suites:
   sources:
   - iana
   protocol: TLS
-  key_exchange: AES
-  authentication: 128 CCM ASCONHASH256
-  encryption: ''
-  hashing: ''
+  key_exchange: '-'
+  authentication: '-'
+  encryption: AES 128 CCM
+  hashing: ASCONHASH256
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0x00'
   - '0x72'
@@ -1577,14 +1617,14 @@ suites:
   sources:
   - iana
   protocol: TLS
-  key_exchange: BELT
-  authentication: CHE256 BELT HASH
-  encryption: ''
-  hashing: ''
+  key_exchange: '-'
+  authentication: '-'
+  encryption: BELT CHE256
+  hashing: BELT HASH
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0x00'
   - '0x73'
@@ -1592,14 +1632,14 @@ suites:
   sources:
   - iana
   protocol: TLS
-  key_exchange: BASH
-  authentication: PRG AE2561 BASH256
-  encryption: ''
-  hashing: ''
+  key_exchange: '-'
+  authentication: '-'
+  encryption: BASH PRG AE2561
+  hashing: BASH256
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0x00'
   - '0x80'
@@ -2866,7 +2906,7 @@ suites:
   encryption: RC4 128 EXPORT40
   hashing: MD5
   old: false
-  export: false
+  export: true
   fips: false
   aead: false
 - code_point:
@@ -2900,7 +2940,7 @@ suites:
   encryption: RC2 128 CBC EXPORT40
   hashing: MD5
   old: false
-  export: false
+  export: true
   fips: false
   aead: false
 - code_point:
@@ -3104,7 +3144,7 @@ suites:
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0x13'
   - '0x07'
@@ -3119,7 +3159,7 @@ suites:
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0x16'
   - '0xB7'
@@ -3634,7 +3674,7 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: SRP
-  authentication: SHA
+  authentication: SRP
   encryption: 3DES EDE CBC
   hashing: SHA
   old: false
@@ -3651,7 +3691,7 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: SRP
-  authentication: SHA RSA
+  authentication: RSA
   encryption: 3DES EDE CBC
   hashing: SHA
   old: false
@@ -3668,7 +3708,7 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: SRP
-  authentication: SHA DSS
+  authentication: DSS
   encryption: 3DES EDE CBC
   hashing: SHA
   old: false
@@ -3685,7 +3725,7 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: SRP
-  authentication: SHA
+  authentication: SRP
   encryption: AES 128 CBC
   hashing: SHA
   old: false
@@ -3702,7 +3742,7 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: SRP
-  authentication: SHA RSA
+  authentication: RSA
   encryption: AES 128 CBC
   hashing: SHA
   old: false
@@ -3719,7 +3759,7 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: SRP
-  authentication: SHA DSS
+  authentication: DSS
   encryption: AES 128 CBC
   hashing: SHA
   old: false
@@ -3736,7 +3776,7 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: SRP
-  authentication: SHA
+  authentication: SRP
   encryption: AES 256 CBC
   hashing: SHA
   old: false
@@ -3753,7 +3793,7 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: SRP
-  authentication: SHA RSA
+  authentication: RSA
   encryption: AES 256 CBC
   hashing: SHA
   old: false
@@ -3770,7 +3810,7 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: SRP
-  authentication: SHA DSS
+  authentication: DSS
   encryption: AES 256 CBC
   hashing: SHA
   old: false
@@ -6243,7 +6283,7 @@ suites:
   - testssl
   protocol: TLS
   key_exchange: '-'
-  authentication: SHA256
+  authentication: '-'
   encryption: 'NULL'
   hashing: SHA256
   old: false
@@ -6259,13 +6299,36 @@ suites:
   - testssl
   protocol: TLS
   key_exchange: '-'
-  authentication: SHA384
+  authentication: '-'
   encryption: 'NULL'
   hashing: SHA384
   old: false
   export: false
   fips: false
   aead: false
+- code_point:
+  - '0xC0'
+  - '0xFF'
+  name: TLS_ECJPAKE_WITH_AES_128_CCM_8
+  sources:
+  - overlay
+  provenance: implementation
+  references:
+  - type: draft
+    id: draft-cragie-tls-ecjpake-01
+    note: Expired draft that defines the name with value 0xTBD.
+  - type: source-code
+    id: Mbed-TLS/mbedtls include/mbedtls/ssl_ciphersuites.h
+    note: Defines MBEDTLS_TLS_ECJPAKE_WITH_AES_128_CCM_8 as 0xC0FF, marked experimental.
+  protocol: TLS
+  key_exchange: ECJPAKE
+  authentication: ECJPAKE
+  encryption: AES 128 CCM 8
+  hashing: SHA256
+  old: false
+  export: false
+  fips: false
+  aead: true
 - code_point:
   - '0xC1'
   - '0x00'
@@ -6374,6 +6437,32 @@ suites:
   authentication: '-'
   encryption: MAGMA MGM S
   hashing: GOSTR341112
+  old: false
+  export: false
+  fips: false
+  aead: true
+- code_point:
+  - '0xCA'
+  - '0xFE'
+  name: TLS_ECDHE_PSK_WITH_AES_128_GCM_SHA256
+  sources:
+  - overlay
+  provenance: implementation
+  references:
+  - type: source-code
+    id: google/boringssl commit 594a58e ssl/s3_lib.c
+    note: 2014 placeholder 0x0300CAFE described as a non-standard ECDHE PSK ciphersuite.
+  - type: rfc
+    id: RFC 8442
+    note: Registers this suite as 0xD0,0x01.
+  superseded_by:
+  - '0xD0'
+  - '0x01'
+  protocol: TLS
+  key_exchange: ECDHE
+  authentication: PSK
+  encryption: AES 128 GCM
+  hashing: SHA256
   old: false
   export: false
   fips: false
@@ -6617,9 +6706,9 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: ECDHE
-  authentication: SM4 CBC SM3
-  encryption: ''
-  hashing: ''
+  authentication: SM2
+  encryption: SM4 CBC
+  hashing: SM3
   old: false
   export: false
   fips: false
@@ -6632,9 +6721,9 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: ECC
-  authentication: SM4 CBC SM3
-  encryption: ''
-  hashing: ''
+  authentication: SM2
+  encryption: SM4 CBC
+  hashing: SM3
   old: false
   export: false
   fips: false
@@ -6647,9 +6736,9 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: IBSDH
-  authentication: SM4 CBC SM3
-  encryption: ''
-  hashing: ''
+  authentication: IBSDH
+  encryption: SM4 CBC
+  hashing: SM3
   old: false
   export: false
   fips: false
@@ -6662,9 +6751,9 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: IBC
-  authentication: SM4 CBC SM3
-  encryption: ''
-  hashing: ''
+  authentication: IBC
+  encryption: SM4 CBC
+  hashing: SM3
   old: false
   export: false
   fips: false
@@ -6677,9 +6766,9 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: RSA
-  authentication: SM4 CBC SM3
-  encryption: ''
-  hashing: ''
+  authentication: RSA
+  encryption: SM4 CBC
+  hashing: SM3
   old: false
   export: false
   fips: false
@@ -6692,9 +6781,9 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: RSA
-  authentication: SM4 CBC SHA1
-  encryption: ''
-  hashing: ''
+  authentication: RSA
+  encryption: SM4 CBC
+  hashing: SHA1
   old: false
   export: false
   fips: false
@@ -6707,9 +6796,9 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: RSA
-  authentication: SM4 CBC SHA256
-  encryption: ''
-  hashing: ''
+  authentication: RSA
+  encryption: SM4 CBC
+  hashing: SHA256
   old: false
   export: false
   fips: false
@@ -6722,13 +6811,13 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: ECDHE
-  authentication: SM4 GCM SM3
-  encryption: ''
-  hashing: ''
+  authentication: SM2
+  encryption: SM4 GCM
+  hashing: SM3
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0xE0'
   - '0x52'
@@ -6737,13 +6826,13 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: ECDHE
-  authentication: SM4 CCM SM3
-  encryption: ''
-  hashing: ''
+  authentication: SM2
+  encryption: SM4 CCM
+  hashing: SM3
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0xE0'
   - '0x53'
@@ -6752,13 +6841,13 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: ECC
-  authentication: SM4 GCM SM3
-  encryption: ''
-  hashing: ''
+  authentication: SM2
+  encryption: SM4 GCM
+  hashing: SM3
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0xE0'
   - '0x55'
@@ -6767,13 +6856,13 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: IBSDH
-  authentication: SM4 GCM SM3
-  encryption: ''
-  hashing: ''
+  authentication: IBSDH
+  encryption: SM4 GCM
+  hashing: SM3
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0xE0'
   - '0x57'
@@ -6782,13 +6871,13 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: IBC
-  authentication: SM4 GCM SM3
-  encryption: ''
-  hashing: ''
+  authentication: IBC
+  encryption: SM4 GCM
+  hashing: SM3
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0xE0'
   - '0x59'
@@ -6797,13 +6886,13 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: RSA
-  authentication: SM4 GCM SM3
-  encryption: ''
-  hashing: ''
+  authentication: RSA
+  encryption: SM4 GCM
+  hashing: SM3
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0xE0'
   - '0x5A'
@@ -6812,13 +6901,13 @@ suites:
   - scanigma
   protocol: TLS
   key_exchange: RSA
-  authentication: SM4 GCM SHA256
-  encryption: ''
-  hashing: ''
+  authentication: RSA
+  encryption: SM4 GCM
+  hashing: SHA256
   old: false
   export: false
   fips: false
-  aead: false
+  aead: true
 - code_point:
   - '0xE4'
   - '0x10'
@@ -7123,6 +7212,114 @@ suites:
   aead: false
 - code_point:
   - '0xFF'
+  - '0x04'
+  name: TLS_ECDHE_BIKE_RSA_WITH_AES_256_GCM_SHA384
+  sources:
+  - overlay
+  provenance: draft
+  references:
+  - type: draft
+    id: draft-campagna-tls-bike-sike-hybrid-01
+    note: Expired draft that defines the suite at {0xFF, 0x04}, a private-use value.
+  protocol: TLS
+  key_exchange: ECDHE BIKE
+  authentication: RSA
+  encryption: AES 256 GCM
+  hashing: SHA384
+  old: false
+  export: false
+  fips: false
+  aead: true
+- code_point:
+  - '0xFF'
+  - '0x08'
+  name: TLS_ECDHE_SIKE_RSA_WITH_AES_256_GCM_SHA384
+  sources:
+  - overlay
+  provenance: draft
+  references:
+  - type: draft
+    id: draft-campagna-tls-bike-sike-hybrid-01
+    note: Expired draft that defines the suite at {0xFF, 0x08}.
+  protocol: TLS
+  key_exchange: ECDHE SIKE
+  authentication: RSA
+  encryption: AES 256 GCM
+  hashing: SHA384
+  old: false
+  export: false
+  fips: false
+  aead: true
+- code_point:
+  - '0xFF'
+  - '0x08'
+  - '0x00'
+  name: SSL_CK_DES_64_CFB64_WITH_MD5_1
+  sources:
+  - overlay
+  provenance: implementation
+  references:
+  - type: source-code
+    id: openssl/openssl ssl/ssl2.h
+    note: SSL2_CK_DES_64_CFB64_WITH_MD5_1 is 0x02ff0800, marked as a SSLeay extension. testssl also lists 0xFF,0x80,0x00.
+  - type: draft
+    id: draft-hickman-netscape-ssl-00
+    note: SSLv2 specification that does not define this cipher kind.
+  protocol: SSL
+  key_exchange: RSA
+  authentication: RSA
+  encryption: DES 64 CFB64
+  hashing: MD5
+  old: false
+  export: false
+  fips: false
+  aead: false
+- code_point:
+  - '0xFF'
+  - '0x08'
+  - '0x10'
+  name: SSL_CK_NULL
+  sources:
+  - overlay
+  provenance: implementation
+  references:
+  - type: source-code
+    id: openssl/openssl ssl/ssl2.h
+    note: SSL2_CK_NULL is 0x02ff0810, marked as a SSLeay extension. testssl also lists 0xFF,0x80,0x10.
+  - type: draft
+    id: draft-hickman-netscape-ssl-00
+    note: SSLv2 specification that does not define this cipher kind.
+  protocol: SSL
+  key_exchange: 'NULL'
+  authentication: 'NULL'
+  encryption: 'NULL'
+  hashing: 'NULL'
+  old: false
+  export: false
+  fips: false
+  aead: false
+- code_point:
+  - '0xFF'
+  - '0x0C'
+  name: TLS_ECDHE_KYBER_RSA_WITH_AES_256_GCM_SHA384
+  sources:
+  - overlay
+  provenance: implementation
+  references:
+  - type: source-code
+    id: aws/s2n-tls tls/s2n_cipher_suites.c
+    note: Defines the suite at 0xFF,0x0C and cites the BIKE/SIKE draft, which does not define a Kyber suite.
+  protocol: TLS
+  key_exchange: ECDHE KYBER
+  authentication: RSA
+  encryption: AES 256 GCM
+  hashing: SHA384
+  old: false
+  export: false
+  fips: false
+  aead: true
+- code_point:
+  - '0xFF'
   - '0x80'
   name: TLS_RSA_WITH_RC2_CBC_MD5
   sources:
@@ -7132,39 +7329,6 @@ suites:
   authentication: RSA
   encryption: RC2 CBC
   hashing: MD5
-  old: false
-  export: false
-  fips: false
-  aead: false
-- code_point:
-  - '0xFF'
-  - '0x80'
-  - '0x00'
-  name: SSL_CK_DES_64_CFB64_WITH_MD5_1
-  sources:
-  - testssl
-  - scanigma
-  protocol: SSL
-  key_exchange: RSA
-  authentication: RSA
-  encryption: DES 64 CFB64
-  hashing: MD5 1
-  old: false
-  export: false
-  fips: false
-  aead: false
-- code_point:
-  - '0xFF'
-  - '0x80'
-  - '0x10'
-  name: SSL_CK_NULL
-  sources:
-  - testssl
-  protocol: SSL
-  key_exchange: 'NULL'
-  authentication: 'NULL'
-  encryption: 'NULL'
-  hashing: 'NULL'
   old: false
   export: false
   fips: false
