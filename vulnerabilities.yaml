@@ -83,3 +83,19 @@ vulnerabilities:
     severity: 2
     description: 'The BASH algorithms (STB 34.101.77) are Belarusian cryptographic standard algorithms. Their security is not proven and their use is not recommended by the IETF. (see iana.org)'
     references: ['https://datatracker.ietf.org/doc/html/draft-kalosha-stb-tls13-01', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
+  - name: 'Obsolete FORTEZZA key exchange'
+    severity: 2
+    description: 'The FORTEZZA Key Exchange Algorithm is only used by cipher suites of SSL 3.0. TLS dropped it: the Fortezza values are reserved and not defined in TLS 1.1 and later (RFC 4346), and the cipher suite values 0x001C and 0x001D are reserved to avoid a collision with the Fortezza based suites in SSL 3 (RFC 5246). It is obsolete and should not be used.'
+    references: ['https://www.rfc-editor.org/rfc/rfc4346', 'https://www.rfc-editor.org/rfc/rfc5246', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
+  - name: 'Draft post-quantum key exchange'
+    severity: 1
+    description: 'This key exchange combines elliptic curve Diffie-Hellman with a post-quantum algorithm that was only specified in experimental or draft form. The hybrid BIKE draft is an expired Internet-Draft, the pre-standard Kyber code points are obsoleted by the ML-KEM hybrids of RFC 10024, and CECPQ1 was an experimental prototype that never followed a published specification. Prefer the standardised ML-KEM hybrid key exchange.'
+    references: ['https://datatracker.ietf.org/doc/draft-campagna-tls-bike-sike-hybrid/', 'https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml', 'https://www.rfc-editor.org/rfc/rfc10024', 'https://www.rfc-editor.org/rfc/rfc9954']
+  - name: 'Experimental password authenticated key exchange'
+    severity: 0
+    description: 'This password authenticated key exchange is not on the IETF Standards Track. ECCPWD (TLS-PWD) is defined in RFC 8492, an Informational RFC from the Independent Submission stream. The ECJPAKE cipher suites are only described in draft-cragie-tls-ecjpake, an expired Internet-Draft, while the underlying J-PAKE protocol is RFC 8236, also Informational.'
+    references: ['https://www.rfc-editor.org/rfc/rfc8492', 'https://www.rfc-editor.org/rfc/rfc8236', 'https://datatracker.ietf.org/doc/draft-cragie-tls-ecjpake/']
+  - name: 'Broken SIKE key exchange'
+    severity: 2
+    description: 'The Supersingular Isogeny Key Encapsulation (SIKE) was broken in 2022. Castryck and Decru published an efficient key recovery attack on the underlying SIDH protocol that breaks SIKEp434 in about ten minutes on a single core. It must not be used.'
+    references: ['https://eprint.iacr.org/2022/975', 'https://datatracker.ietf.org/doc/draft-campagna-tls-bike-sike-hybrid/']

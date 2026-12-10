@@ -18,7 +18,7 @@ technologies:
   - category: key_exchange
     value: 'CECPQ1'
     long_name: 'Combined Elliptic-Curve and Post-Quantum 1'
-    vulnerabilities: []
+    vulnerabilities: ['Draft post-quantum key exchange']
   - category: key_exchange
     value: 'DH'
     long_name: 'Diffie-Hellman'
@@ -34,7 +34,7 @@ technologies:
   - category: key_exchange
     value: 'ECCPWD'
     long_name: 'TLS-PWD'
-    vulnerabilities: []
+    vulnerabilities: ['Experimental password authenticated key exchange']
   - category: key_exchange
     value: 'ECDH'
     long_name: 'Elliptic Curve Diffie-Hellman'
@@ -46,23 +46,23 @@ technologies:
   - category: key_exchange
     value: 'ECDHE BIKE'
     long_name: 'Elliptic Curve Diffie-Hellman Ephemeral hybrid with BIKE'
-    vulnerabilities: []
+    vulnerabilities: ['Draft post-quantum key exchange']
   - category: key_exchange
     value: 'ECDHE KYBER'
     long_name: 'Elliptic Curve Diffie-Hellman Ephemeral hybrid with Kyber'
-    vulnerabilities: []
+    vulnerabilities: ['Draft post-quantum key exchange']
   - category: key_exchange
     value: 'ECDHE SIKE'
     long_name: 'Elliptic Curve Diffie-Hellman Ephemeral hybrid with SIKE'
-    vulnerabilities: []
+    vulnerabilities: ['Broken SIKE key exchange']
   - category: key_exchange
     value: 'ECJPAKE'
     long_name: 'Elliptic Curve Password Authenticated Key Exchange by Juggling'
-    vulnerabilities: []
+    vulnerabilities: ['Experimental password authenticated key exchange']
   - category: key_exchange
     value: 'FORTEZZA KEA'
     long_name: 'FORTEZZA Key Exchange Algorithm'
-    vulnerabilities: []
+    vulnerabilities: ['Obsolete FORTEZZA key exchange']
   - category: key_exchange
     value: 'GOSTR341001'
     long_name: 'VKO GOST R 34.10-2001'
@@ -114,7 +114,7 @@ technologies:
   - category: authentication
     value: 'ECCPWD'
     long_name: 'TLS-PWD'
-    vulnerabilities: []
+    vulnerabilities: ['Experimental password authenticated key exchange']
   - category: authentication
     value: 'ECDSA'
     long_name: 'Elliptic Curve Digital Signature Algorithm'
@@ -122,11 +122,11 @@ technologies:
   - category: authentication
     value: 'ECJPAKE'
     long_name: 'Elliptic Curve Password Authenticated Key Exchange by Juggling'
-    vulnerabilities: []
+    vulnerabilities: ['Experimental password authenticated key exchange']
   - category: authentication
     value: 'FORTEZZA KEA'
     long_name: 'FORTEZZA Key Exchange Algorithm'
-    vulnerabilities: []
+    vulnerabilities: ['Obsolete FORTEZZA key exchange']
   - category: authentication
     value: 'GOSTR341001'
     long_name: 'GOST R 34.10-2001'
