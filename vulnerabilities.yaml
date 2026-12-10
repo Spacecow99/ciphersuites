@@ -67,3 +67,19 @@ vulnerabilities:
     severity: 2
     description: 'The GOST algorithms are Russian cryptographic standard algorithms. Their security is not proven and its use is not recommended by the IETF. (see ietf.org)'
     references: ['https://www.rfc-editor.org/rfc/rfc9189']
+  - name: 'ShangMi 2'
+    severity: 2
+    description: 'The ShangMi 2 (SM2) elliptic curve algorithms (digital signature, key exchange and public key encryption) are chinese algorithms, which will be or are already mandatory for TLS encrypted connections in China. The security of these algorithms is not proven and their use is not recommended by the IETF. (see ietf.org)'
+    references: ['https://www.rfc-editor.org/rfc/rfc8998', 'https://raw.githubusercontent.com/Trisia/gotlcp/main/doc/AboutTLCP.md']
+  - name: 'ShangMi 9'
+    severity: 2
+    description: 'The ShangMi 9 (SM9) identity-based cryptographic algorithms are chinese algorithms, used by the identity-based cipher suites (IBC and IBSDH) of the chinese TLCP protocol (GB/T 38636-2020). The security of these algorithms is not proven and they are not used by any cipher suite in the IANA TLS cipher suite registry.'
+    references: ['https://raw.githubusercontent.com/Trisia/gotlcp/main/doc/AboutTLCP.md', 'https://raw.githubusercontent.com/Trisia/gotlcp/main/doc/IBC-Config.md', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
+  - name: 'BelT'
+    severity: 2
+    description: 'The BelT algorithms (STB 34.101.31) are Belarusian cryptographic standard algorithms. Their security is not proven and their use is not recommended by the IETF. (see iana.org)'
+    references: ['https://datatracker.ietf.org/doc/html/draft-kalosha-stb-tls13-01', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
+  - name: 'BASH'
+    severity: 2
+    description: 'The BASH algorithms (STB 34.101.77) are Belarusian cryptographic standard algorithms. Their security is not proven and their use is not recommended by the IETF. (see iana.org)'
+    references: ['https://datatracker.ietf.org/doc/html/draft-kalosha-stb-tls13-01', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']

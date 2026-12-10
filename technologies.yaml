@@ -30,7 +30,7 @@ technologies:
   - category: key_exchange
     value: 'ECC'
     long_name: 'Elliptic Curve Cryptography key exchange (TLCP)'
-    vulnerabilities: ['Non-ephemeral Key Exchange']
+    vulnerabilities: ['Non-ephemeral Key Exchange', 'ShangMi 2']
   - category: key_exchange
     value: 'ECCPWD'
     long_name: 'TLS-PWD'
@@ -78,11 +78,11 @@ technologies:
   - category: key_exchange
     value: 'IBC'
     long_name: 'Identity-Based Cryptography key exchange (TLCP)'
-    vulnerabilities: ['Non-ephemeral Key Exchange']
+    vulnerabilities: ['Non-ephemeral Key Exchange', 'ShangMi 9']
   - category: key_exchange
     value: 'IBSDH'
     long_name: 'Identity-Based Signature Diffie-Hellman key exchange (TLCP)'
-    vulnerabilities: []
+    vulnerabilities: ['ShangMi 9']
   - category: key_exchange
     value: 'KRB5'
     long_name: 'Kerberos 5'
@@ -130,23 +130,23 @@ technologies:
   - category: authentication
     value: 'GOSTR341001'
     long_name: 'GOST R 34.10-2001'
-    vulnerabilities: []
+    vulnerabilities: ['GOST']
   - category: authentication
     value: 'GOSTR341012'
     long_name: 'GOST R 34.10-2012'
-    vulnerabilities: []
+    vulnerabilities: ['GOST']
   - category: authentication
     value: 'GOSTR341094'
     long_name: 'GOST R 34.10-1994'
-    vulnerabilities: []
+    vulnerabilities: ['GOST']
   - category: authentication
     value: 'IBC'
     long_name: 'Identity-Based Cryptography (TLCP)'
-    vulnerabilities: []
+    vulnerabilities: ['ShangMi 9']
   - category: authentication
     value: 'IBSDH'
     long_name: 'Identity-Based Signature Diffie-Hellman (TLCP)'
-    vulnerabilities: []
+    vulnerabilities: ['ShangMi 9']
   - category: authentication
     value: 'KRB5'
     long_name: 'Kerberos 5'
@@ -166,7 +166,7 @@ technologies:
   - category: authentication
     value: 'SM2'
     long_name: 'ShangMi 2 Elliptic Curve Signature Algorithm'
-    vulnerabilities: []
+    vulnerabilities: ['ShangMi 2']
   - category: authentication
     value: 'SRP'
     long_name: 'Secure Remote Password'
@@ -254,11 +254,11 @@ technologies:
   - category: encryption
     value: 'BASH PRG AE2561'
     long_name: 'BASH PRG authenticated encryption (STB 34.101.77), parameter set AE2561'
-    vulnerabilities: []
+    vulnerabilities: ['BASH']
   - category: encryption
     value: 'BELT CHE256'
     long_name: 'BELT CHE authenticated encryption with a 256-bit key (STB 34.101.31)'
-    vulnerabilities: []
+    vulnerabilities: ['BelT']
   - category: encryption
     value: 'CAMELLIA 128 CBC'
     long_name: 'CAMELLIA with 128bit key in Cipher Block Chaining mode'
@@ -418,11 +418,11 @@ technologies:
   - category: hashing
     value: 'BASH256'
     long_name: 'BASH hash with 256-bit output (STB 34.101.77)'
-    vulnerabilities: []
+    vulnerabilities: ['BASH']
   - category: hashing
     value: 'BELT HASH'
     long_name: 'BELT hash (STB 34.101.31)'
-    vulnerabilities: []
+    vulnerabilities: ['BelT']
   - category: hashing
     value: 'GOSTR341112'
     long_name: 'GOST R 34.11-2012'
