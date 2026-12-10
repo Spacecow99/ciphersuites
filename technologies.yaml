@@ -5,7 +5,7 @@ kind: technologies
 technologies:
   - category: protocol
     value: 'SSL'
-    long_name: 'Secure Socket Layer'
+    long_name: 'Secure Sockets Layer'
     vulnerabilities: ['Secure Sockets Layer']
     reviewed: '2026-12-10'
   - category: protocol

@@ -85,12 +85,12 @@ vulnerabilities:
     references: ['https://datatracker.ietf.org/doc/html/draft-kalosha-stb-tls13-01', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
   - name: 'Obsolete FORTEZZA key exchange'
     severity: 2
-    description: 'The FORTEZZA Key Exchange Algorithm is only used by cipher suites of SSL 3.0. TLS dropped it: the Fortezza values are reserved and not defined in TLS 1.1 and later (RFC 4346), and the cipher suite values 0x001C and 0x001D are reserved to avoid a collision with the Fortezza based suites in SSL 3 (RFC 5246). It is obsolete and should not be used.'
-    references: ['https://www.rfc-editor.org/rfc/rfc4346', 'https://www.rfc-editor.org/rfc/rfc5246', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
+    description: 'The FORTEZZA Key Exchange Algorithm is defined only for SSL 3.0 (RFC 6101). TLS never defined it: from TLS 1.0 on, the cipher suite values 0x001C and 0x001D are reserved to avoid a collision with the Fortezza based suites of SSL 3 (RFC 4346, RFC 5246). It is obsolete and should not be used.'
+    references: ['https://www.rfc-editor.org/rfc/rfc4346', 'https://www.rfc-editor.org/rfc/rfc5246', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv', 'https://www.rfc-editor.org/rfc/rfc6101']
   - name: 'Draft post-quantum key exchange'
     severity: 1
-    description: 'This key exchange combines elliptic curve Diffie-Hellman with a post-quantum algorithm that was only specified in experimental or draft form. The hybrid BIKE draft is an expired Internet-Draft, the pre-standard Kyber code points are obsoleted by the ML-KEM hybrids of RFC 10024, and CECPQ1 was an experimental prototype that never followed a published specification. Prefer the standardised ML-KEM hybrid key exchange.'
-    references: ['https://datatracker.ietf.org/doc/draft-campagna-tls-bike-sike-hybrid/', 'https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml', 'https://www.rfc-editor.org/rfc/rfc10024', 'https://www.rfc-editor.org/rfc/rfc9954']
+    description: 'This key exchange combines elliptic curve Diffie-Hellman with a post-quantum algorithm that was only specified in experimental or draft form. The ECDHE BIKE and ECDHE KYBER cipher suites (0xFF01 to 0xFF0C) are defined only in draft-campagna-tls-bike-sike-hybrid, an expired Internet-Draft for TLS 1.2 based on NIST round 3 candidates, and CECPQ1 was an experimental implementation that, according to RFC 9954, did not follow any Internet-Draft. Kyber has since been standardised as ML-KEM, and RFC 10024 specifies its hybrid key exchange for TLS. Prefer the standardised ML-KEM hybrid key exchange.'
+    references: ['https://datatracker.ietf.org/doc/draft-campagna-tls-bike-sike-hybrid/', 'https://www.rfc-editor.org/rfc/rfc10024', 'https://www.rfc-editor.org/rfc/rfc9954']
   - name: 'Experimental password authenticated key exchange'
     severity: 0
     description: 'This password authenticated key exchange is not on the IETF Standards Track. ECCPWD (TLS-PWD) is defined in RFC 8492, an Informational RFC from the Independent Submission stream. The ECJPAKE cipher suites are only described in draft-cragie-tls-ecjpake, an expired Internet-Draft, while the underlying J-PAKE protocol is RFC 8236, also Informational.'
@@ -109,7 +109,7 @@ vulnerabilities:
     references: ['https://www.rfc-editor.org/rfc/rfc5246']
   - name: 'Pre-standard cipher suite'
     severity: 0
-    description: 'This cipher suite uses a code point from an earlier draft or implementation instead of one assigned by IANA. For example, the ChaCha20-Poly1305 suites 0xCC13 to 0xCC15 lie in an unassigned range, while the standardised suites use 0xCCA8 to 0xCCAA (RFC 7905), and 0x0047 to 0x004C are reserved to avoid conflicts with deployed implementations.'
+    description: 'This cipher suite uses a code point that IANA has not assigned to it (an unassigned, reserved or private-use value), left over from an earlier implementation. For example, the ChaCha20-Poly1305 suites 0xCC13 to 0xCC15 lie in an unassigned range, while the standardised suites use 0xCCA8 to 0xCCAA (RFC 7905), and 0x0047 to 0x004C are reserved to avoid conflicts with deployed implementations.'
     references: ['https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv', 'https://www.rfc-editor.org/rfc/rfc7905']
   - name: 'Truncated authentication tag'
     severity: 1
@@ -117,7 +117,7 @@ vulnerabilities:
     references: ['https://www.rfc-editor.org/rfc/rfc6655', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
   - name: 'Non-standard or draft cipher suite'
     severity: 0
-    description: 'This cipher suite is not defined in a published TLS standard. The Salsa20 suites were only specified in draft-josefsson-salsa20-tls, an Internet-Draft last revised in 2013 that has expired. The AEGIS algorithms are specified in the Informational RFC 10032, but their TLS cipher suites exist only in the Internet-Draft draft-denis-tls-aegis.'
+    description: 'This cipher suite is not defined in a published TLS standard. The Salsa20 suites were only specified in draft-josefsson-salsa20-tls, an Internet-Draft last revised in 2013 that has expired. The AEGIS algorithms are specified in the Informational RFC 10032, but their TLS cipher suites are specified only in the Internet-Draft draft-denis-tls-aegis (IANA lists them as not recommended).'
     references: ['https://datatracker.ietf.org/doc/draft-josefsson-salsa20-tls/', 'https://www.rfc-editor.org/rfc/rfc10032', 'https://datatracker.ietf.org/doc/draft-denis-tls-aegis/', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
   - name: 'Digital Signature Algorithm'
     severity: 1
