@@ -6,7 +6,7 @@ technologies:
   - category: protocol
     value: 'SSL'
     long_name: 'Secure Socket Layer'
-    vulnerabilities: []
+    vulnerabilities: ['Secure Sockets Layer']
   - category: protocol
     value: 'TLS'
     long_name: 'Transport Layer Security'
@@ -110,7 +110,7 @@ technologies:
   - category: authentication
     value: 'DSS'
     long_name: 'Digital Signature Standard'
-    vulnerabilities: []
+    vulnerabilities: ['Digital Signature Algorithm']
   - category: authentication
     value: 'ECCPWD'
     long_name: 'TLS-PWD'
@@ -194,11 +194,11 @@ technologies:
   - category: encryption
     value: 'AEGIS 128L'
     long_name: 'AEGIS 128L'
-    vulnerabilities: []
+    vulnerabilities: ['Non-standard or draft cipher suite']
   - category: encryption
     value: 'AEGIS 256'
     long_name: 'AEGIS 256'
-    vulnerabilities: []
+    vulnerabilities: ['Non-standard or draft cipher suite']
   - category: encryption
     value: 'AES 128 CBC'
     long_name: 'Advanced Encryption Standard with 128bit key in Cipher Block Chaining mode'
@@ -210,7 +210,7 @@ technologies:
   - category: encryption
     value: 'AES 128 CCM 8'
     long_name: 'Advanced Encryption Standard with 128bit key in Counter with CBC-MAC mode with 8-Octet ICV'
-    vulnerabilities: []
+    vulnerabilities: ['Truncated authentication tag']
   - category: encryption
     value: 'AES 128 GCM'
     long_name: 'Advanced Encryption Standard with 128bit key in Galois/Counter mode'
@@ -226,7 +226,7 @@ technologies:
   - category: encryption
     value: 'AES 256 CCM 8'
     long_name: 'Advanced Encryption Standard with 256bit key in Counter with CBC-MAC mode with an 8-Octet ICV'
-    vulnerabilities: []
+    vulnerabilities: ['Truncated authentication tag']
   - category: encryption
     value: 'AES 256 GCM'
     long_name: 'Advanced Encryption Standard with 256bit key in Galois/Counter mode'
@@ -306,7 +306,7 @@ technologies:
   - category: encryption
     value: 'ESTREAM SALSA20'
     long_name: 'eSTREAM Salsa20 stream cipher'
-    vulnerabilities: []
+    vulnerabilities: ['Non-standard or draft cipher suite']
   - category: encryption
     value: 'FORTEZZA CBC'
     long_name: 'FORTEZZA block cipher in Cipher Block Chaining mode'
@@ -390,7 +390,7 @@ technologies:
   - category: encryption
     value: 'SALSA20'
     long_name: 'Salsa20'
-    vulnerabilities: []
+    vulnerabilities: ['Non-standard or draft cipher suite']
   - category: encryption
     value: 'SEED CBC'
     long_name: 'SEED in Cipher Block Chaining mode'
@@ -438,7 +438,7 @@ technologies:
   - category: hashing
     value: 'NULL'
     long_name: 'NULL Hash'
-    vulnerabilities: []
+    vulnerabilities: ['NULL Hash']
   - category: hashing
     value: 'SHA'
     long_name: 'Secure Hash Algorithm 1'
@@ -470,4 +470,4 @@ technologies:
   - category: flag
     value: 'old'
     long_name: 'Pre-standard (OLD) cipher suite'
-    vulnerabilities: []
+    vulnerabilities: ['Pre-standard cipher suite']
