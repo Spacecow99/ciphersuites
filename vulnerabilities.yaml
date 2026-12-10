@@ -9,40 +9,40 @@ vulnerabilities:
     references: ['https://freakattack.com/']
   - name: 'Secure Hash Algorithm 1'
     severity: 1
-    description: 'The Secure Hash Algorithm 1 has been proven to be insecure as of 2017 (see shattered.io).'
-    references: ['https://shattered.io']
+    description: 'The Secure Hash Algorithm 1 is no longer collision resistant: in 2017 researchers demonstrated a practical collision for full SHA-1. A chosen-prefix collision followed in 2020 (Leurent and Peyrin, see eprint.iacr.org 2020/014). These are collision attacks. HMAC-SHA1 is not known to be affected by them.'
+    references: ['https://www.rfc-editor.org/rfc/rfc9155', 'https://www.rfc-editor.org/rfc/rfc6194', 'https://eprint.iacr.org/2020/014']
   - name: 'Message Digest 5'
     severity: 2
-    description: 'The Message Digest 5 algorithm suffers form multiple vulnerabilities and is considered insecure.'
-    references: []
+    description: 'The Message Digest 5 algorithm suffers from multiple vulnerabilities and is considered insecure.'
+    references: ['https://www.rfc-editor.org/rfc/rfc6151']
   - name: 'Anonymous key exchange'
     severity: 2
     description: 'Anonymous key exchanges are generally vulnerable to Man in the Middle attacks.'
-    references: []
+    references: ['https://www.rfc-editor.org/rfc/rfc5246']
   - name: 'Rivest Cipher 4'
     severity: 2
     description: 'IETF has officially prohibited RC4 for use in TLS in RFC 7465. Therefore, it can be considered insecure.'
-    references: []
+    references: ['https://www.rfc-editor.org/rfc/rfc7465']
   - name: 'NULL Encryption'
     severity: 2
     description: 'This cipher suite uses no encryption at all. Hence, it is not providing confidentiality.'
-    references: []
+    references: ['https://www.rfc-editor.org/rfc/rfc5246']
   - name: 'NULL Authentication'
     severity: 2
-    description: 'This cipher suite uses no authentication at all. Hence, it is not providing integrity.'
-    references: []
+    description: 'This cipher suite uses no authentication at all. Hence, it is not providing authentication.'
+    references: ['https://www.rfc-editor.org/rfc/rfc5246']
   - name: 'Data Encryption Standard'
     severity: 2
-    description: 'DES is considered weak, primarily due to its short key-lengths of 40 or 65-Bit. Furthermore, it has been withdrawn as a standard by the National Institute of Standards and Technology in 2005.'
-    references: []
+    description: 'DES is considered weak, primarily due to its short key length of 56 bits (40 bits in export variants). Furthermore, it has been withdrawn as a standard by the National Institute of Standards and Technology in 2005.'
+    references: ['https://csrc.nist.gov/news/2005/withdrawal-of-fips-46-3-fips-74-and-fips-81', 'https://csrc.nist.gov/pubs/fips/46-3/final', 'https://www.rfc-editor.org/rfc/rfc4346', 'https://www.rfc-editor.org/rfc/rfc9325']
   - name: 'Triple-DES'
     severity: 1
-    description: 'While Triple-DES is still recognized as a secure symmetric-key encryption, a more and more standardizations bodies and projects decide to deprecate this algorithm. Though not broken, it has been proven to suffer from several vulnerabilities in the past (see sweet32.info).'
+    description: 'While Triple-DES is still recognized as a secure symmetric-key encryption, more and more standardization bodies and projects decide to deprecate this algorithm. Though not broken, it has been proven to suffer from several vulnerabilities in the past (see sweet32.info).'
     references: ['https://sweet32.info']
   - name: 'Non-ephemeral Key Exchange'
     severity: 1
     description: 'This key exchange algorithm does not support Perfect Forward Secrecy (PFS) which is recommended, so attackers cannot decrypt the complete communication stream.'
-    references: []
+    references: ['https://www.rfc-editor.org/rfc/rfc5246', 'https://www.rfc-editor.org/rfc/rfc9325']
   - name: 'Cipher Block Chaining'
     severity: 1
     description: 'In 2013, researchers demonstrated a timing attack against several TLS implementations using the CBC encryption algorithm (see isg.rhul.ac.uk). Additionally, the CBC mode is vulnerable to plain-text attacks in TLS 1.0, SSL 3.0 and lower. A fix has been introduced with TLS 1.2 in form of the GCM mode which is not vulnerable to the BEAST attack. GCM should be preferred over CBC.'
