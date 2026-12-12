@@ -237,7 +237,7 @@ technologies:
     value: '3DES EDE CBC'
     long_name: 'Triple-DES (Encrypt Decrypt Encrypt) in Cipher Block Chaining mode'
     vulnerabilities: ['Triple-DES', 'Cipher Block Chaining']
-    reviewed: '2026-12-10'
+    reviewed: '2026-12-12'
   - category: encryption
     value: 'AEGIS 128L'
     long_name: 'AEGIS 128L'
@@ -352,7 +352,7 @@ technologies:
     value: 'DES 192 EDE3 CBC'
     long_name: 'Triple Data Encryption Standard with 192bit key in Cipher Block Chaining mode'
     vulnerabilities: ['Triple-DES', 'Cipher Block Chaining']
-    reviewed: '2026-12-10'
+    reviewed: '2026-12-12'
   - category: encryption
     value: 'DES 64 CBC'
     long_name: 'Data Encryption Standard with 64bit key in Cipher Block Chaining mode'
@@ -391,13 +391,13 @@ technologies:
   - category: encryption
     value: 'IDEA 128 CBC'
     long_name: 'IDEA with 128bit key in Cipher Block Chaining mode'
-    vulnerabilities: ['Cipher Block Chaining']
-    reviewed: '2026-12-10'
+    vulnerabilities: ['International Data Encryption Algorithm', 'Cipher Block Chaining']
+    reviewed: '2026-12-12'
   - category: encryption
     value: 'IDEA CBC'
     long_name: 'IDEA in Cipher Block Chaining mode'
-    vulnerabilities: ['Cipher Block Chaining']
-    reviewed: '2026-12-10'
+    vulnerabilities: ['International Data Encryption Algorithm', 'Cipher Block Chaining']
+    reviewed: '2026-12-12'
   - category: encryption
     value: 'KUZNYECHIK CTR OMAC'
     long_name: 'Kuznyechik Block Cipher in CTR with OMAC'
