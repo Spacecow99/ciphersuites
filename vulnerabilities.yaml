@@ -37,8 +37,12 @@ vulnerabilities:
     references: ['https://csrc.nist.gov/news/2005/withdrawal-of-fips-46-3-fips-74-and-fips-81', 'https://csrc.nist.gov/pubs/fips/46-3/final', 'https://www.rfc-editor.org/rfc/rfc4346', 'https://www.rfc-editor.org/rfc/rfc9325']
   - name: 'Triple-DES'
     severity: 1
-    description: 'While Triple-DES is still recognized as a secure symmetric-key encryption, more and more standardization bodies and projects decide to deprecate this algorithm. Though not broken, it has been proven to suffer from several vulnerabilities in the past (see sweet32.info).'
-    references: ['https://sweet32.info']
+    description: 'Triple-DES offers at most 112 bits of security because of meet-in-the-middle attacks, and its 64-bit block exposes long-lived connections to birthday attacks such as Sweet32 (see sweet32.info). RFC 9325 says implementations SHOULD NOT negotiate cipher suites that offer less than 128 bits of security, and NIST SP 800-131A Rev. 2 disallowed Triple-DES encryption after 2023.'
+    references: ['https://sweet32.info', 'https://www.rfc-editor.org/rfc/rfc9325', 'https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar2.pdf']
+  - name: 'International Data Encryption Algorithm'
+    severity: 1
+    description: 'RFC 5469 no longer recommends IDEA for general use in TLS, and TLS 1.2 removed it. IDEA uses a 64-bit block, so long-lived connections are exposed to birthday attacks such as Sweet32 (see sweet32.info).'
+    references: ['https://www.rfc-editor.org/rfc/rfc5469', 'https://www.iana.org/assignments/tls-parameters/', 'https://sweet32.info']
   - name: 'Non-ephemeral Key Exchange'
     severity: 1
     description: 'This key exchange algorithm does not support Perfect Forward Secrecy (PFS) which is recommended, so attackers cannot decrypt the complete communication stream.'
