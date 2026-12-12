@@ -9,40 +9,40 @@ vulnerabilities:
     references: ['https://freakattack.com/']
   - name: 'Secure Hash Algorithm 1'
     severity: 1
-    description: 'The Secure Hash Algorithm 1 has been proven to be insecure as of 2017 (see shattered.io).'
-    references: ['https://shattered.io']
+    description: 'The Secure Hash Algorithm 1 is no longer collision resistant: in 2017 researchers demonstrated a practical collision for full SHA-1. A chosen-prefix collision followed in 2020 (Leurent and Peyrin, see eprint.iacr.org 2020/014). These are collision attacks. HMAC-SHA1 is not known to be affected by them.'
+    references: ['https://www.rfc-editor.org/rfc/rfc9155', 'https://www.rfc-editor.org/rfc/rfc6194', 'https://eprint.iacr.org/2020/014']
   - name: 'Message Digest 5'
     severity: 2
-    description: 'The Message Digest 5 algorithm suffers form multiple vulnerabilities and is considered insecure.'
-    references: []
+    description: 'The Message Digest 5 algorithm suffers from multiple vulnerabilities and is considered insecure.'
+    references: ['https://www.rfc-editor.org/rfc/rfc6151']
   - name: 'Anonymous key exchange'
     severity: 2
     description: 'Anonymous key exchanges are generally vulnerable to Man in the Middle attacks.'
-    references: []
+    references: ['https://www.rfc-editor.org/rfc/rfc5246']
   - name: 'Rivest Cipher 4'
     severity: 2
     description: 'IETF has officially prohibited RC4 for use in TLS in RFC 7465. Therefore, it can be considered insecure.'
-    references: []
+    references: ['https://www.rfc-editor.org/rfc/rfc7465']
   - name: 'NULL Encryption'
     severity: 2
     description: 'This cipher suite uses no encryption at all. Hence, it is not providing confidentiality.'
-    references: []
+    references: ['https://www.rfc-editor.org/rfc/rfc5246']
   - name: 'NULL Authentication'
     severity: 2
-    description: 'This cipher suite uses no authentication at all. Hence, it is not providing integrity.'
-    references: []
+    description: 'This cipher suite uses no authentication at all. Hence, it is not providing authentication.'
+    references: ['https://www.rfc-editor.org/rfc/rfc5246']
   - name: 'Data Encryption Standard'
     severity: 2
-    description: 'DES is considered weak, primarily due to its short key-lengths of 40 or 65-Bit. Furthermore, it has been withdrawn as a standard by the National Institute of Standards and Technology in 2005.'
-    references: []
+    description: 'DES is considered weak, primarily due to its short key length of 56 bits (40 bits in export variants). Furthermore, it has been withdrawn as a standard by the National Institute of Standards and Technology in 2005.'
+    references: ['https://csrc.nist.gov/news/2005/withdrawal-of-fips-46-3-fips-74-and-fips-81', 'https://csrc.nist.gov/pubs/fips/46-3/final', 'https://www.rfc-editor.org/rfc/rfc4346', 'https://www.rfc-editor.org/rfc/rfc9325']
   - name: 'Triple-DES'
     severity: 1
-    description: 'While Triple-DES is still recognized as a secure symmetric-key encryption, a more and more standardizations bodies and projects decide to deprecate this algorithm. Though not broken, it has been proven to suffer from several vulnerabilities in the past (see sweet32.info).'
+    description: 'While Triple-DES is still recognized as a secure symmetric-key encryption, more and more standardization bodies and projects decide to deprecate this algorithm. Though not broken, it has been proven to suffer from several vulnerabilities in the past (see sweet32.info).'
     references: ['https://sweet32.info']
   - name: 'Non-ephemeral Key Exchange'
     severity: 1
     description: 'This key exchange algorithm does not support Perfect Forward Secrecy (PFS) which is recommended, so attackers cannot decrypt the complete communication stream.'
-    references: []
+    references: ['https://www.rfc-editor.org/rfc/rfc5246', 'https://www.rfc-editor.org/rfc/rfc9325']
   - name: 'Cipher Block Chaining'
     severity: 1
     description: 'In 2013, researchers demonstrated a timing attack against several TLS implementations using the CBC encryption algorithm (see isg.rhul.ac.uk). Additionally, the CBC mode is vulnerable to plain-text attacks in TLS 1.0, SSL 3.0 and lower. A fix has been introduced with TLS 1.2 in form of the GCM mode which is not vulnerable to the BEAST attack. GCM should be preferred over CBC.'
@@ -67,3 +67,59 @@ vulnerabilities:
     severity: 2
     description: 'The GOST algorithms are Russian cryptographic standard algorithms. Their security is not proven and its use is not recommended by the IETF. (see ietf.org)'
     references: ['https://www.rfc-editor.org/rfc/rfc9189']
+  - name: 'ShangMi 2'
+    severity: 2
+    description: 'The ShangMi 2 (SM2) elliptic curve algorithms (digital signature, key exchange and public key encryption) are chinese algorithms, which will be or are already mandatory for TLS encrypted connections in China. The security of these algorithms is not proven and their use is not recommended by the IETF. (see ietf.org)'
+    references: ['https://www.rfc-editor.org/rfc/rfc8998', 'https://raw.githubusercontent.com/Trisia/gotlcp/main/doc/AboutTLCP.md']
+  - name: 'ShangMi 9'
+    severity: 2
+    description: 'The ShangMi 9 (SM9) identity-based cryptographic algorithms are chinese algorithms, used by the identity-based cipher suites (IBC and IBSDH) of the chinese TLCP protocol (GB/T 38636-2020). The security of these algorithms is not proven and they are not used by any cipher suite in the IANA TLS cipher suite registry.'
+    references: ['https://raw.githubusercontent.com/Trisia/gotlcp/main/doc/AboutTLCP.md', 'https://raw.githubusercontent.com/Trisia/gotlcp/main/doc/IBC-Config.md', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
+  - name: 'BelT'
+    severity: 2
+    description: 'The BelT algorithms (STB 34.101.31) are Belarusian cryptographic standard algorithms. Their security is not proven and their use is not recommended by the IETF. (see iana.org)'
+    references: ['https://datatracker.ietf.org/doc/html/draft-kalosha-stb-tls13-01', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
+  - name: 'BASH'
+    severity: 2
+    description: 'The BASH algorithms (STB 34.101.77) are Belarusian cryptographic standard algorithms. Their security is not proven and their use is not recommended by the IETF. (see iana.org)'
+    references: ['https://datatracker.ietf.org/doc/html/draft-kalosha-stb-tls13-01', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
+  - name: 'Obsolete FORTEZZA key exchange'
+    severity: 2
+    description: 'The FORTEZZA Key Exchange Algorithm is defined only for SSL 3.0 (RFC 6101). TLS never defined it: from TLS 1.0 on, the cipher suite values 0x001C and 0x001D are reserved to avoid a collision with the Fortezza based suites of SSL 3 (RFC 4346, RFC 5246). It is obsolete and should not be used.'
+    references: ['https://www.rfc-editor.org/rfc/rfc4346', 'https://www.rfc-editor.org/rfc/rfc5246', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv', 'https://www.rfc-editor.org/rfc/rfc6101']
+  - name: 'Draft post-quantum key exchange'
+    severity: 1
+    description: 'This key exchange combines elliptic curve Diffie-Hellman with a post-quantum algorithm that was only specified in experimental or draft form. The ECDHE BIKE and ECDHE KYBER cipher suites (0xFF01 to 0xFF0C) are defined only in draft-campagna-tls-bike-sike-hybrid, an expired Internet-Draft for TLS 1.2 based on NIST round 3 candidates, and CECPQ1 was an experimental implementation that, according to RFC 9954, did not follow any Internet-Draft. Kyber has since been standardised as ML-KEM, and RFC 10024 specifies its hybrid key exchange for TLS. Prefer the standardised ML-KEM hybrid key exchange.'
+    references: ['https://datatracker.ietf.org/doc/draft-campagna-tls-bike-sike-hybrid/', 'https://www.rfc-editor.org/rfc/rfc10024', 'https://www.rfc-editor.org/rfc/rfc9954']
+  - name: 'Experimental password authenticated key exchange'
+    severity: 0
+    description: 'This password authenticated key exchange is not on the IETF Standards Track. ECCPWD (TLS-PWD) is defined in RFC 8492, an Informational RFC from the Independent Submission stream. The ECJPAKE cipher suites are only described in draft-cragie-tls-ecjpake, an expired Internet-Draft, while the underlying J-PAKE protocol is RFC 8236, also Informational.'
+    references: ['https://www.rfc-editor.org/rfc/rfc8492', 'https://www.rfc-editor.org/rfc/rfc8236', 'https://datatracker.ietf.org/doc/draft-cragie-tls-ecjpake/']
+  - name: 'Broken SIKE key exchange'
+    severity: 2
+    description: 'The Supersingular Isogeny Key Encapsulation (SIKE) was broken in 2022. Castryck and Decru published an efficient key recovery attack on the underlying SIDH protocol that breaks SIKEp434 in about ten minutes on a single core. It must not be used.'
+    references: ['https://eprint.iacr.org/2022/975', 'https://datatracker.ietf.org/doc/draft-campagna-tls-bike-sike-hybrid/']
+  - name: 'Secure Sockets Layer'
+    severity: 2
+    description: 'SSL 2.0 and SSL 3.0 are prohibited. RFC 6176 forbids SSL 2.0, and RFC 7568 forbids SSL 3.0, whose CBC padding trivially permits recovery of plaintext (POODLE) and whose MAC-then-encrypt construction cannot be fixed without TLS extensions.'
+    references: ['https://www.rfc-editor.org/rfc/rfc6176', 'https://www.rfc-editor.org/rfc/rfc7568']
+  - name: 'NULL Hash'
+    severity: 2
+    description: 'This cipher suite uses no hash or message authentication code (the MAC size is zero), so records are not protected against modification. TLS_NULL_WITH_NULL_NULL provides no more protection than an unsecured connection and must not be negotiated.'
+    references: ['https://www.rfc-editor.org/rfc/rfc5246']
+  - name: 'Pre-standard cipher suite'
+    severity: 0
+    description: 'This cipher suite uses a code point that IANA has not assigned to it (an unassigned, reserved or private-use value), left over from an earlier implementation. For example, the ChaCha20-Poly1305 suites 0xCC13 to 0xCC15 lie in an unassigned range, while the standardised suites use 0xCCA8 to 0xCCAA (RFC 7905), and 0x0047 to 0x004C are reserved to avoid conflicts with deployed implementations.'
+    references: ['https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv', 'https://www.rfc-editor.org/rfc/rfc7905']
+  - name: 'Truncated authentication tag'
+    severity: 1
+    description: 'These AES-CCM cipher suites use an 8-octet authentication tag instead of the full 16 octets, to save bandwidth in constrained networks. The IANA TLS cipher suite registry does not recommend any CCM_8 suite.'
+    references: ['https://www.rfc-editor.org/rfc/rfc6655', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
+  - name: 'Non-standard or draft cipher suite'
+    severity: 0
+    description: 'This cipher suite is not defined in a published TLS standard. The Salsa20 suites were only specified in draft-josefsson-salsa20-tls, an Internet-Draft last revised in 2013 that has expired. The AEGIS algorithms are specified in the Informational RFC 10032, but their TLS cipher suites are specified only in the Internet-Draft draft-denis-tls-aegis (IANA lists them as not recommended).'
+    references: ['https://datatracker.ietf.org/doc/draft-josefsson-salsa20-tls/', 'https://www.rfc-editor.org/rfc/rfc10032', 'https://datatracker.ietf.org/doc/draft-denis-tls-aegis/', 'https://www.iana.org/assignments/tls-parameters/tls-parameters-4.csv']
+  - name: 'Digital Signature Algorithm'
+    severity: 1
+    description: 'FIPS 186-5 no longer approves the Digital Signature Algorithm (DSA) for digital signature generation. It may only be used to verify signatures generated earlier. TLS 1.3 removed DSA as well.'
+    references: ['https://csrc.nist.gov/pubs/fips/186-5/final', 'https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf', 'https://www.rfc-editor.org/rfc/rfc9846']

@@ -5,469 +5,586 @@ kind: technologies
 technologies:
   - category: protocol
     value: 'SSL'
-    long_name: 'Secure Socket Layer'
-    vulnerabilities: []
+    long_name: 'Secure Sockets Layer'
+    vulnerabilities: ['Secure Sockets Layer']
+    reviewed: '2026-12-10'
   - category: protocol
     value: 'TLS'
     long_name: 'Transport Layer Security'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: '-'
     long_name: '-'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'CECPQ1'
     long_name: 'Combined Elliptic-Curve and Post-Quantum 1'
-    vulnerabilities: []
+    vulnerabilities: ['Draft post-quantum key exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'DH'
     long_name: 'Diffie-Hellman'
     vulnerabilities: ['Non-ephemeral Key Exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'DHE'
     long_name: 'Diffie-Hellman Ephemeral'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'ECC'
     long_name: 'Elliptic Curve Cryptography key exchange (TLCP)'
-    vulnerabilities: ['Non-ephemeral Key Exchange']
+    vulnerabilities: ['Non-ephemeral Key Exchange', 'ShangMi 2']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'ECCPWD'
     long_name: 'TLS-PWD'
-    vulnerabilities: []
+    vulnerabilities: ['Experimental password authenticated key exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'ECDH'
     long_name: 'Elliptic Curve Diffie-Hellman'
     vulnerabilities: ['Non-ephemeral Key Exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'ECDHE'
     long_name: 'Elliptic Curve Diffie-Hellman Ephemeral'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'ECDHE BIKE'
     long_name: 'Elliptic Curve Diffie-Hellman Ephemeral hybrid with BIKE'
-    vulnerabilities: []
+    vulnerabilities: ['Draft post-quantum key exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'ECDHE KYBER'
     long_name: 'Elliptic Curve Diffie-Hellman Ephemeral hybrid with Kyber'
-    vulnerabilities: []
+    vulnerabilities: ['Draft post-quantum key exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'ECDHE SIKE'
     long_name: 'Elliptic Curve Diffie-Hellman Ephemeral hybrid with SIKE'
-    vulnerabilities: []
+    vulnerabilities: ['Broken SIKE key exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'ECJPAKE'
     long_name: 'Elliptic Curve Password Authenticated Key Exchange by Juggling'
-    vulnerabilities: []
+    vulnerabilities: ['Experimental password authenticated key exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'FORTEZZA KEA'
     long_name: 'FORTEZZA Key Exchange Algorithm'
-    vulnerabilities: []
+    vulnerabilities: ['Obsolete FORTEZZA key exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'GOSTR341001'
     long_name: 'VKO GOST R 34.10-2001'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'GOSTR341012'
     long_name: 'VKO GOST R 34.10-2012'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'GOSTR341094'
     long_name: 'VKO GOST R 34.10-1994'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'IBC'
     long_name: 'Identity-Based Cryptography key exchange (TLCP)'
-    vulnerabilities: ['Non-ephemeral Key Exchange']
+    vulnerabilities: ['Non-ephemeral Key Exchange', 'ShangMi 9']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'IBSDH'
     long_name: 'Identity-Based Signature Diffie-Hellman key exchange (TLCP)'
-    vulnerabilities: []
+    vulnerabilities: ['ShangMi 9']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'KRB5'
     long_name: 'Kerberos 5'
     vulnerabilities: ['Non-ephemeral Key Exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'NULL'
     long_name: 'NULL Key exchange'
     vulnerabilities: ['Non-ephemeral Key Exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'PSK'
     long_name: 'Pre-Shared Key'
     vulnerabilities: ['Non-ephemeral Key Exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'RSA'
     long_name: 'Rivest Shamir Adleman algorithm'
     vulnerabilities: ['Non-ephemeral Key Exchange']
+    reviewed: '2026-12-10'
   - category: key_exchange
     value: 'SRP'
     long_name: 'Secure Remote Password'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: authentication
     value: '-'
     long_name: '-'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'DSS'
     long_name: 'Digital Signature Standard'
-    vulnerabilities: []
+    vulnerabilities: ['Digital Signature Algorithm']
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'ECCPWD'
     long_name: 'TLS-PWD'
-    vulnerabilities: []
+    vulnerabilities: ['Experimental password authenticated key exchange']
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'ECDSA'
     long_name: 'Elliptic Curve Digital Signature Algorithm'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'ECJPAKE'
     long_name: 'Elliptic Curve Password Authenticated Key Exchange by Juggling'
-    vulnerabilities: []
+    vulnerabilities: ['Experimental password authenticated key exchange']
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'FORTEZZA KEA'
     long_name: 'FORTEZZA Key Exchange Algorithm'
-    vulnerabilities: []
+    vulnerabilities: ['Obsolete FORTEZZA key exchange']
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'GOSTR341001'
     long_name: 'GOST R 34.10-2001'
-    vulnerabilities: []
+    vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'GOSTR341012'
     long_name: 'GOST R 34.10-2012'
-    vulnerabilities: []
+    vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'GOSTR341094'
     long_name: 'GOST R 34.10-1994'
-    vulnerabilities: []
+    vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'IBC'
     long_name: 'Identity-Based Cryptography (TLCP)'
-    vulnerabilities: []
+    vulnerabilities: ['ShangMi 9']
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'IBSDH'
     long_name: 'Identity-Based Signature Diffie-Hellman (TLCP)'
-    vulnerabilities: []
+    vulnerabilities: ['ShangMi 9']
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'KRB5'
     long_name: 'Kerberos 5'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'NULL'
     long_name: 'Null Authentication'
     vulnerabilities: ['NULL Authentication']
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'PSK'
     long_name: 'Pre-Shared Key'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'RSA'
     long_name: 'Rivest Shamir Adleman algorithm'
     vulnerabilities: ['RSA Authentication']
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'SM2'
     long_name: 'ShangMi 2 Elliptic Curve Signature Algorithm'
-    vulnerabilities: []
+    vulnerabilities: ['ShangMi 2']
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'SRP'
     long_name: 'Secure Remote Password'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: authentication
     value: 'anon'
     long_name: 'Anonymous'
     vulnerabilities: ['Anonymous key exchange']
+    reviewed: '2026-12-10'
   - category: encryption
     value: '-'
     long_name: '-'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: encryption
     value: '28147 CNT'
     long_name: 'GOST 28147-89'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: encryption
     value: '28147 CNT IMIT'
     long_name: 'GOST 28147-89 with IMIT28147'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: encryption
     value: '3DES EDE CBC'
     long_name: 'Triple-DES (Encrypt Decrypt Encrypt) in Cipher Block Chaining mode'
     vulnerabilities: ['Triple-DES', 'Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'AEGIS 128L'
     long_name: 'AEGIS 128L'
-    vulnerabilities: []
+    vulnerabilities: ['Non-standard or draft cipher suite']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'AEGIS 256'
     long_name: 'AEGIS 256'
-    vulnerabilities: []
+    vulnerabilities: ['Non-standard or draft cipher suite']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'AES 128 CBC'
     long_name: 'Advanced Encryption Standard with 128bit key in Cipher Block Chaining mode'
     vulnerabilities: ['Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'AES 128 CCM'
     long_name: 'Advanced Encryption Standard with 128bit key in Counter with CBC-MAC mode'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'AES 128 CCM 8'
     long_name: 'Advanced Encryption Standard with 128bit key in Counter with CBC-MAC mode with 8-Octet ICV'
-    vulnerabilities: []
+    vulnerabilities: ['Truncated authentication tag']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'AES 128 GCM'
     long_name: 'Advanced Encryption Standard with 128bit key in Galois/Counter mode'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'AES 256 CBC'
     long_name: 'Advanced Encryption Standard with 256bit key in Cipher Block Chaining mode'
     vulnerabilities: ['Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'AES 256 CCM'
     long_name: 'Advanced Encryption Standard with 256bit key in Counter with CBC-MAC mode'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'AES 256 CCM 8'
     long_name: 'Advanced Encryption Standard with 256bit key in Counter with CBC-MAC mode with an 8-Octet ICV'
-    vulnerabilities: []
+    vulnerabilities: ['Truncated authentication tag']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'AES 256 GCM'
     long_name: 'Advanced Encryption Standard with 256bit key in Galois/Counter mode'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'ARIA 128 CBC'
     long_name: 'ARIA with 128bit key in Cipher Block Chaining mode'
     vulnerabilities: ['Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'ARIA 128 GCM'
     long_name: 'ARIA with 128bit key in Galois/Counter mode'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'ARIA 256 CBC'
     long_name: 'ARIA with 256bit key in Cipher Block Chaining mode'
     vulnerabilities: ['Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'ARIA 256 GCM'
     long_name: 'ARIA with 256bit key in Galois/Counter mode'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'ASCONAEAD128'
     long_name: 'ASCON-AEAD128 authenticated encryption'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'BASH PRG AE2561'
     long_name: 'BASH PRG authenticated encryption (STB 34.101.77), parameter set AE2561'
-    vulnerabilities: []
+    vulnerabilities: ['BASH']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'BELT CHE256'
     long_name: 'BELT CHE authenticated encryption with a 256-bit key (STB 34.101.31)'
-    vulnerabilities: []
+    vulnerabilities: ['BelT']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'CAMELLIA 128 CBC'
     long_name: 'CAMELLIA with 128bit key in Cipher Block Chaining mode'
     vulnerabilities: ['Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'CAMELLIA 128 GCM'
     long_name: 'CAMELLIA with 128bit key in Galois/Counter mode'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'CAMELLIA 256 CBC'
     long_name: 'CAMELLIA with 256bit key in Cipher Block Chaining mode'
     vulnerabilities: ['Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'CAMELLIA 256 GCM'
     long_name: 'CAMELLIA with 256bit key in Galois/Counter mode'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'CHACHA20 POLY1305'
     long_name: 'ChaCha stream cipher and Poly1305 authenticator'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'DES 192 EDE3 CBC'
     long_name: 'Triple Data Encryption Standard with 192bit key in Cipher Block Chaining mode'
-    vulnerabilities: ['Data Encryption Standard', 'Cipher Block Chaining']
+    vulnerabilities: ['Triple-DES', 'Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'DES 64 CBC'
     long_name: 'Data Encryption Standard with 64bit key in Cipher Block Chaining mode'
     vulnerabilities: ['Data Encryption Standard', 'Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'DES 64 CFB64'
     long_name: 'Data Encryption Standard with 64bit key in Cipher Feedback mode with 64bit-width'
     vulnerabilities: ['Data Encryption Standard']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'DES CBC'
     long_name: 'Data Encryption Standard with 56bit key in Cipher Block Chaining mode'
     vulnerabilities: ['Data Encryption Standard', 'Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'DES CBC 40'
     long_name: 'Data Encryption Standard with 40bit key in Cipher Block Chaining mode'
-    vulnerabilities: ['Data Encryption Standard', 'Cipher Block Chaining']
+    vulnerabilities: ['Data Encryption Standard', 'Cipher Block Chaining', 'Export-grade cipher suite']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'DES40 CBC'
     long_name: 'Data Encryption Standard with 40bit key in Cipher Block Chaining mode'
-    vulnerabilities: ['Data Encryption Standard', 'Cipher Block Chaining']
+    vulnerabilities: ['Data Encryption Standard', 'Cipher Block Chaining', 'Export-grade cipher suite']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'ESTREAM SALSA20'
     long_name: 'eSTREAM Salsa20 stream cipher'
-    vulnerabilities: []
+    vulnerabilities: ['Non-standard or draft cipher suite']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'FORTEZZA CBC'
     long_name: 'FORTEZZA block cipher in Cipher Block Chaining mode'
     vulnerabilities: ['Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'IDEA 128 CBC'
     long_name: 'IDEA with 128bit key in Cipher Block Chaining mode'
     vulnerabilities: ['Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'IDEA CBC'
     long_name: 'IDEA in Cipher Block Chaining mode'
     vulnerabilities: ['Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'KUZNYECHIK CTR OMAC'
     long_name: 'Kuznyechik Block Cipher in CTR with OMAC'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'KUZNYECHIK MGM L'
     long_name: 'Kuznyechik Block Cipher in MGM'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'KUZNYECHIK MGM S'
     long_name: 'Kuznyechik Block Cipher in MGM'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'MAGMA CTR OMAC'
     long_name: 'MAGMA Block Cipher in CTR with OMAC'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'MAGMA MGM L'
     long_name: 'Magma Block Cipher in MGM, long message variant'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'MAGMA MGM S'
     long_name: 'Magma Block Cipher in MGM'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'NULL'
     long_name: 'NULL Encryption'
     vulnerabilities: ['NULL Encryption']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'RC2 128 CBC'
     long_name: 'Rivest Cipher 2 with 128bit key in Cipher Block Chaining mode'
     vulnerabilities: ['Rivest Cipher 2', 'Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'RC2 128 CBC EXPORT40'
     long_name: 'Export Grade Rivest Cipher 2 with 128bit key in Cipher Block Chaining mode'
-    vulnerabilities: ['Rivest Cipher 2', 'Cipher Block Chaining']
+    vulnerabilities: ['Rivest Cipher 2', 'Cipher Block Chaining', 'Export-grade cipher suite']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'RC2 56'
     long_name: 'Rivest Cipher 2 with 56bit key'
-    vulnerabilities: ['Rivest Cipher 2']
+    vulnerabilities: ['Rivest Cipher 2', 'Export-grade cipher suite']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'RC2 CBC'
     long_name: 'Rivest Cipher 2 in Cipher Block Chaining mode'
     vulnerabilities: ['Rivest Cipher 2', 'Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'RC2 CBC 40'
     long_name: 'Rivest Cipher 2 with 40bit key in Cipher Block Chaining mode'
-    vulnerabilities: ['Rivest Cipher 2', 'Cipher Block Chaining']
+    vulnerabilities: ['Rivest Cipher 2', 'Cipher Block Chaining', 'Export-grade cipher suite']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'RC4 128'
     long_name: 'Rivest Cipher 4 with 128bit key'
     vulnerabilities: ['Rivest Cipher 4']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'RC4 128 EXPORT40'
     long_name: 'Export Grade Rivest Cipher 4 with 128bit key'
-    vulnerabilities: ['Rivest Cipher 4']
+    vulnerabilities: ['Rivest Cipher 4', 'Export-grade cipher suite']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'RC4 40'
     long_name: 'Rivest Cipher 4 with 40bit key'
-    vulnerabilities: ['Rivest Cipher 4']
+    vulnerabilities: ['Rivest Cipher 4', 'Export-grade cipher suite']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'RC4 56'
     long_name: 'Rivest Cipher 4 with 56bit key'
-    vulnerabilities: ['Rivest Cipher 4']
+    vulnerabilities: ['Rivest Cipher 4', 'Export-grade cipher suite']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'RC4 64'
     long_name: 'Rivest Cipher 4 with 64bit key'
     vulnerabilities: ['Rivest Cipher 4']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'SALSA20'
     long_name: 'Salsa20'
-    vulnerabilities: []
+    vulnerabilities: ['Non-standard or draft cipher suite']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'SEED CBC'
     long_name: 'SEED in Cipher Block Chaining mode'
     vulnerabilities: ['Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'SM4 CBC'
     long_name: 'ShangMi 4 Encryption Algorithm in Cipher Block Chaining mode'
     vulnerabilities: ['ShangMi 4 Encryption', 'Cipher Block Chaining']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'SM4 CCM'
     long_name: 'ShangMi 4 Encryption Algorithm in Counter with CBC-MAC mode'
     vulnerabilities: ['ShangMi 4 Encryption']
+    reviewed: '2026-12-10'
   - category: encryption
     value: 'SM4 GCM'
     long_name: 'ShangMi 4 Encryption Algorithm in Galois/Counter Mode'
     vulnerabilities: ['ShangMi 4 Encryption']
+    reviewed: '2026-12-10'
   - category: hashing
     value: '-'
     long_name: '-'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'ASCONHASH256'
     long_name: 'ASCON-Hash256'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'BASH256'
     long_name: 'BASH hash with 256-bit output (STB 34.101.77)'
-    vulnerabilities: []
+    vulnerabilities: ['BASH']
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'BELT HASH'
     long_name: 'BELT hash (STB 34.101.31)'
-    vulnerabilities: []
+    vulnerabilities: ['BelT']
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'GOSTR341112'
     long_name: 'GOST R 34.11-2012'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'GOSTR341194'
     long_name: 'GOST R 34.11-1994'
     vulnerabilities: ['GOST']
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'MD5'
     long_name: 'Message Digest 5'
     vulnerabilities: ['Message Digest 5']
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'NULL'
     long_name: 'NULL Hash'
-    vulnerabilities: []
+    vulnerabilities: ['NULL Hash']
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'SHA'
     long_name: 'Secure Hash Algorithm 1'
     vulnerabilities: ['Secure Hash Algorithm 1']
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'SHA1'
     long_name: 'Secure Hash Algorithm 1'
     vulnerabilities: ['Secure Hash Algorithm 1']
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'SHA256'
     long_name: 'Secure Hash Algorithm 256'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'SHA384'
     long_name: 'Secure Hash Algorithm 384'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'SHA512'
     long_name: 'Secure Hash Algorithm 512'
     vulnerabilities: []
+    reviewed: '2026-12-10'
   - category: hashing
     value: 'SM3'
     long_name: 'ShangMi 3 Hashing Algorithm'
     vulnerabilities: ['ShangMi 3 Hash']
+    reviewed: '2026-12-10'
   - category: flag
     value: 'export'
     long_name: 'Export-grade cipher suite'
     vulnerabilities: ['Export-grade cipher suite']
+    reviewed: '2026-12-10'
   - category: flag
     value: 'old'
     long_name: 'Pre-standard (OLD) cipher suite'
-    vulnerabilities: []
+    vulnerabilities: ['Pre-standard cipher suite']
+    reviewed: '2026-12-10'
